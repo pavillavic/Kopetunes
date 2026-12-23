@@ -1,61 +1,35 @@
-# Kopetunes para Android
+# Kopetunes
 
-**Versión de prueba 0.38.1 · Android 8 o posterior · Interfaz en español**
+**Android 8+ · Preview 0.38.1 · Spanish interface / Interfaz en español**
 
 [Download the APK / Descargar la APK](https://github.com/pavillavic/Kopetunes/releases/download/v0.38.1-pruebas/Kopetunes-pruebas.apk) · [SHA-256](https://github.com/pavillavic/Kopetunes/releases/download/v0.38.1-pruebas/SHA256SUMS.txt)
 
-[Español](#español) · [English](#english)
-
-## Español
-
-¿Quieres sacar los acordes de una canción, practicar un cambio que se te atora o escuchar con claridad qué hace el bajo? En Kopetunes puedes abrir la canción desde tu teléfono y trabajar con ella ahí mismo. También puedes grabar algo que estás tocando y sacar los acordes de tu propia toma. El análisis de audio se hace en el dispositivo y los modelos vienen incluidos en la APK.
-
-### Saca los acordes y practícalos
-
-Abre **Detector armónico** y graba una toma o importa un WAV o MP3. Al terminar el análisis, verás los acordes en la línea de tiempo. Toca uno para escuchar desde donde entra. Si el cambio quedó adelantado o atrasado, puedes moverlo. Si falta un acorde en medio de un tramo, divide el tramo y escribe el acorde que falta.
-
-Puedes repetir un pasaje, bajar la velocidad y consultar cómo poner los dedos en guitarra, piano o ukelele. El cifrado se puede mostrar con nombres como **Do, Re, Mi** o **C, D, E**. Si quieres recorrer el flujo sin cargar un archivo, pulsa **Analizar ejemplo**.
-
-### Ve qué acorde estás tocando
-
-En **Escucha en vivo**, toca en una guitarra con afinación estándar y mira qué acorde reconoce el teléfono mientras tocas. Puedes indicar en qué traste tienes el capo, revisar el bajo sugerido y corregir un acorde si la lectura no coincide con lo que tocaste. Si quieres conservar la secuencia, exporta el historial a JSON antes de salir. En este modo se descarta el audio.
-
-### Prepara una hoja con la letra y los acordes
-
-Puedes pedirle a Kopetunes que transcriba la letra con Whisper. Si la voz se pierde entre los instrumentos, puedes aislarla antes de transcribir. Si ya tienes la letra correcta, pégala y sincronízala con la voz detectada o marca a mano el inicio de cada verso mientras escuchas. Después puedes ajustar dónde cae cada acorde para que quede sobre la sílaba que le corresponde.
-
-También puedes revisar el pulso y los acentos de una toma, corregir el BPM y marcar dónde empieza el primer compás. Para practicar por separado tienes un metrónomo con compás ajustable y un afinador para guitarra estándar.
-
-### Escucha cada instrumento por separado y retoma la mezcla otro día
-
-En **Separar pistas**, abre una canción mono o estéreo de hasta cinco minutos y 160 MB. Kopetunes crea cuatro pistas: **voz, batería, bajo y otros instrumentos**. Puedes dejar solo el bajo para aprender su parte, silenciar la voz para cantar encima o bajar la batería sin quitarla del todo.
-
-Espera a que aparezca **Guardado en la biblioteca**. Cuando vuelvas, abre la canción desde **Biblioteca** para recuperar las cuatro pistas, la posición y los ajustes de volumen, silencio y solo. La sesión abre en pausa. La biblioteca ocupa espacio en el teléfono y se borra si borras los datos de la app.
-
-### Graba voz y compara el resultado
-
-En **Grabadora de voz** puedes grabar directamente o importar una toma. Escucha el original y la versión procesada mientras ajustas la reducción de ruido, las respiraciones, la sibilancia, la compresión y la ecualización. Cuando te guste cómo suena, guarda el WAV.
-
-### Guarda lo que trabajaste
-
-Exporta los acordes en **PDF, CSV o JSON**, la hoja de letra y acordes en **TXT**, y el audio en **WAV**. En el mezclador puedes descargar una pista individual o un WAV con la mezcla y los ajustes que aplicaste. Android te deja elegir dónde guardar el archivo.
+[English](#english) · [Español](#español)
 
 ## English
 
-Kopetunes is an on-device music studio for working out songs, practicing parts, and recording voice. The APK includes the audio models so you can process music on the phone without a network connection. This preview's interface is in Spanish.
+Kopetunes is an Android music workstation for harmonic analysis, lyric transcription, voice recording, and stem mixing. The APK bundles the audio models and runs inference locally.
 
-- **Work out a song.** Record or import audio and see detected chords on the timeline. Correct a symbol, move a chord change, split or join segments, loop a passage, and slow playback. View guitar, piano, or ukulele fingerings. Choose letter names or Spanish note names.
-- **Follow chords while you play.** Live listening detects chords from a standard-tuned guitar. Set the capo position, review the suggested bass note, and correct entries. Export the history as JSON. Live listening discards the audio.
-- **Build a chord sheet.** Transcribe lyrics with Whisper and optionally isolate the vocals first. Paste your own lyrics, sync them to the detected words, or mark line starts as you listen. Edit where chords fall against the lyrics.
-- **Find the beat and practice.** Review the beat and accents, adjust the BPM, and mark the downbeat. Use the adjustable metronome and standard guitar tuner for practice.
-- **Separate and mix stems.** Import a mono or stereo song up to five minutes and 160 MB. The four stems are vocals, drums, bass, and other instruments. Adjust volume, mute or solo a stem, and return later to the same stems, playback position, and mix through the device library.
-- **Record and process voice.** Record or import a take. Compare the original and processed audio as you adjust noise reduction, breath noise, sibilance, compression, and EQ.
-- **Export your work.** Save chord charts as PDF, CSV, or JSON, lyric sheets as TXT, and audio, individual stems, or the mix as WAV.
+- **Harmonic analysis.** Detect chords in recorded or imported audio. Edit chord symbols and boundaries on the waveform, split or merge segments, and group arpeggios. Loop regions, adjust playback speed, and view guitar, piano, and ukulele fingerings with letter or solfège notation.
+- **Live chord detection.** Analyze standard-tuned guitar through the microphone. Review chord candidates and bass notes, set the capo position for fingering suggestions, and edit or export events as JSON. Live listening discards the input audio.
+- **Lyrics and rhythm.** Transcribe with Whisper and optional vocal isolation. Align pasted lyrics to the detected words or mark line starts manually. Edit chord placement on the lyric sheet. Estimate tempo and accents, then adjust BPM, time signature, and downbeat. Includes a metronome and a standard guitar tuner.
+- **Voice recording and processing.** Record or import a take and compare the original and processed signals. Adjust noise reduction, breath attenuation, de-essing, compression, and EQ.
+- **Stem separation and session library.** Open-Unmix UMX-HQ separates vocals, drums, bass, and other instruments at 44.1 kHz. Input can be mono or stereo, up to five minutes and 160 MB. Each stem has volume, mute, and solo controls. The library stores the four stems, mix settings, and playback position. Restored sessions open paused.
+- **Export.** Save chords as PDF, CSV, or JSON, lyric sheets as TXT, and individual stems or the rendered mix as WAV. Android supplies the destination picker.
 
-## Instalación y pruebas · Installation and testing
+Stem separation, session recovery after relaunch, and microphone capture were verified on a Galaxy S21+ running Android 15. Live detection accuracy and latency with a real guitar are pending. The APK uses a test signing key and requires an up-to-date Android System WebView.
 
-Descarga **Kopetunes-pruebas.apk**. Esta edición usa una firma de pruebas y requiere Android System WebView actualizado. En un Galaxy S21+ con Android 15 se comprobó que la app separa una canción, recupera sus pistas y el estado de la mezcla al volver a abrirla, y puede capturar audio del micrófono. Queda pendiente medir la precisión y el retardo de la detección en vivo con una guitarra real.
+## Español
 
-Download **Kopetunes-pruebas.apk**. This build uses a test signing key and requires an up-to-date Android System WebView. On a Galaxy S21+ with Android 15, we verified stem separation, session recovery after relaunch, and microphone capture. Live chord accuracy and latency with a real guitar still need testing.
+Kopetunes es un estudio musical para Android que integra análisis armónico, transcripción de letras, grabación de voz y mezcla por pistas. Los modelos de audio vienen incluidos en la APK y la inferencia se ejecuta en el dispositivo.
+
+- **Análisis armónico.** Detecta acordes en grabaciones o archivos importados. Sobre la forma de onda puedes corregir el cifrado, ajustar los puntos de cambio, dividir o unir tramos y agrupar arpegios. También puedes repetir un pasaje, ajustar la velocidad y consultar digitaciones para guitarra, piano y ukelele con cifrado latino o anglosajón.
+- **Detección en vivo.** Analiza una guitarra en afinación estándar por el micrófono. Muestra acordes candidatos y la nota del bajo. La posición del capo se usa para sugerir digitaciones. Puedes corregir los eventos del historial y exportarlos en JSON. El audio capturado durante la escucha se descarta.
+- **Letra y ritmo.** Transcribe con Whisper y permite aislar la voz antes del análisis. Puedes sincronizar una letra existente con las palabras detectadas, marcar a mano el inicio de cada verso y ajustar la posición de los acordes sobre el texto. El análisis rítmico estima el tempo y los acentos, con ajuste manual de BPM, compás y primer tiempo. Incluye metrónomo y afinador de guitarra.
+- **Grabación y procesamiento de voz.** Graba o importa una toma y compara la señal original con la procesada. Puedes ajustar la reducción de ruido y respiraciones, el control de sibilancia, la compresión y la ecualización.
+- **Separación y biblioteca.** Open-Unmix UMX-HQ separa voz, batería, bajo y otros instrumentos a 44,1 kHz. Admite audio mono o estéreo de hasta cinco minutos y 160 MB. Cada pista tiene controles de volumen, silencio y solo. La biblioteca guarda las cuatro pistas, los ajustes de mezcla y la posición. Al recuperar una sesión, la reproducción queda en pausa.
+- **Exportación.** Guarda acordes en PDF, CSV o JSON, hojas de letra y acordes en TXT, y pistas individuales o la mezcla en WAV. El destino se elige con el selector de archivos de Android.
+
+En un Galaxy S21+ con Android 15 se verificaron la separación, la recuperación de sesiones tras volver a abrir la app y la captura del micrófono. Queda pendiente medir la precisión y el retardo de la detección en vivo con guitarra real. La APK usa una firma de pruebas y requiere Android System WebView actualizado.
 
 [Third-party notices / Avisos de terceros](https://github.com/pavillavic/Kopetunes/releases/download/v0.38.1-pruebas/THIRD-PARTY-NOTICES.txt)
