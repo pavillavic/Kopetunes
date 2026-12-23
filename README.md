@@ -21,7 +21,7 @@ Stem separation, session recovery after relaunch, and microphone capture were ve
 
 ## Español
 
-Kopetunes es un estudio musical para Android que integra análisis armónico, transcripción de letras, grabación de voz y mezcla por pistas. Los modelos de audio vienen incluidos en la APK y la inferencia se ejecuta en el dispositivo.
+Kopetunes es una herramienta musical para Android que integra análisis armónico, transcripción de letras, grabación de voz y mezcla por pistas. Los modelos de audio vienen incluidos en la APK y la inferencia se ejecuta en el dispositivo.
 
 - **Análisis armónico.** Detecta acordes en grabaciones o archivos importados. Sobre la forma de onda puedes corregir el cifrado, ajustar los puntos de cambio, dividir o unir tramos y agrupar arpegios. También puedes repetir un pasaje, ajustar la velocidad y consultar digitaciones para guitarra, piano y ukelele con cifrado latino o anglosajón.
 - **Detección en vivo.** Analiza una guitarra en afinación estándar por el micrófono. Muestra acordes candidatos y la nota del bajo. La posición del capo se usa para sugerir digitaciones. Puedes corregir los eventos del historial y exportarlos en JSON. El audio capturado durante la escucha se descarta.
