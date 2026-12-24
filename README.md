@@ -6,9 +6,27 @@
 
 [English](#english) · [Español](#español)
 
+
+
 ## English
 
 Kopetunes is an Android music workstation for harmonic analysis, lyric transcription, voice recording, and stem mixing. The APK includes the audio models and processes audio on the device.
+
+[**Complete feature guide**](GUIDE.md) · [**28 screenshots**](GALLERY.md)
+
+<a href="https://raw.githubusercontent.com/pavillavic/Kopetunes/5253b77b10a48bf4667842609c77f0f85cc546d8/images/0.39.2/en/home.png"><img src="https://raw.githubusercontent.com/pavillavic/Kopetunes/5253b77b10a48bf4667842609c77f0f85cc546d8/images/0.39.2/en/home.png" width="290" alt="The chord detector and demo waveform on a Galaxy S21+"></a>
+
+*Home captured on a Galaxy S21+ running Android 15. The other views show the APK interface in a mobile test environment with sample sessions and inputs.*
+
+| **Waveform and playback**<br><a href="https://raw.githubusercontent.com/pavillavic/Kopetunes/5253b77b10a48bf4667842609c77f0f85cc546d8/images/0.39.2/en/timeline.png"><img src="https://raw.githubusercontent.com/pavillavic/Kopetunes/5253b77b10a48bf4667842609c77f0f85cc546d8/images/0.39.2/en/timeline.png" width="240" alt="Demo with playback, loop, speed, volume and zoom controls"></a> | **Stem separation**<br><a href="https://raw.githubusercontent.com/pavillavic/Kopetunes/5253b77b10a48bf4667842609c77f0f85cc546d8/images/0.39.2/en/stems.png"><img src="https://raw.githubusercontent.com/pavillavic/Kopetunes/5253b77b10a48bf4667842609c77f0f85cc546d8/images/0.39.2/en/stems.png" width="240" alt="Four stereo waveforms from the same rehearsal file"></a> |
+| :---: | :---: |
+| **Live chords**<br><a href="https://raw.githubusercontent.com/pavillavic/Kopetunes/5253b77b10a48bf4667842609c77f0f85cc546d8/images/0.39.2/en/live.png"><img src="https://raw.githubusercontent.com/pavillavic/Kopetunes/5253b77b10a48bf4667842609c77f0f85cc546d8/images/0.39.2/en/live.png" width="240" alt="Current chord, bass, notes, capo and recent events with test input"></a> | **Voice recorder**<br><a href="https://raw.githubusercontent.com/pavillavic/Kopetunes/5253b77b10a48bf4667842609c77f0f85cc546d8/images/0.39.2/en/voice.png"><img src="https://raw.githubusercontent.com/pavillavic/Kopetunes/5253b77b10a48bf4667842609c77f0f85cc546d8/images/0.39.2/en/voice.png" width="240" alt="Voice waveform and original versus processed playback"></a> |
+
+### Quick start
+
+1. Open the APK. If Kopetunes is already installed, choose **Update** to keep your library.
+2. Tap **Analyze demo**, import audio, or record a take.
+3. Open the folder to resume your chord charts, voice takes, and mixes.
 
 **New in 0.39.2.** Kopetunes now follows the Android language setting. The interface opens in Spanish when Spanish is selected and in English otherwise. Each session keeps its own transcription language. This preview also introduces a new app icon, a consistent waveform layout before and after analysis, and a single library for chord charts, voice takes, and mixes.
 
@@ -28,6 +46,22 @@ Both interface languages, microphone capture, stem separation, transcription, an
 
 Kopetunes es una herramienta musical para Android que integra análisis armónico, transcripción de letras, grabación de voz y mezcla por pistas. Los modelos de audio vienen incluidos en la APK y el procesamiento se realiza en el dispositivo.
 
+[**Guía completa de funciones**](GUIA.md) · [**28 capturas**](GALERIA.md)
+
+<a href="https://raw.githubusercontent.com/pavillavic/Kopetunes/5253b77b10a48bf4667842609c77f0f85cc546d8/images/0.39.2/es/home.png"><img src="https://raw.githubusercontent.com/pavillavic/Kopetunes/5253b77b10a48bf4667842609c77f0f85cc546d8/images/0.39.2/es/home.png" width="290" alt="Detector armónico y pista de ejemplo en un Galaxy S21+"></a>
+
+*Inicio capturado en el Galaxy S21+ con Android 15. Las demás vistas se capturaron con la interfaz de la APK en un entorno de prueba móvil, con sesiones y señales de ejemplo.*
+
+| **Reproducción**<br><a href="https://raw.githubusercontent.com/pavillavic/Kopetunes/5253b77b10a48bf4667842609c77f0f85cc546d8/images/0.39.2/es/timeline.png"><img src="https://raw.githubusercontent.com/pavillavic/Kopetunes/5253b77b10a48bf4667842609c77f0f85cc546d8/images/0.39.2/es/timeline.png" width="240" alt="Ejemplo con controles de reproducción, repetición, velocidad, volumen y zoom"></a> | **Separación de pistas**<br><a href="https://raw.githubusercontent.com/pavillavic/Kopetunes/5253b77b10a48bf4667842609c77f0f85cc546d8/images/0.39.2/es/stems.png"><img src="https://raw.githubusercontent.com/pavillavic/Kopetunes/5253b77b10a48bf4667842609c77f0f85cc546d8/images/0.39.2/es/stems.png" width="240" alt="Cuatro pistas estéreo obtenidas del mismo archivo de ensayo"></a> |
+| :---: | :---: |
+| **Escucha en vivo**<br><a href="https://raw.githubusercontent.com/pavillavic/Kopetunes/5253b77b10a48bf4667842609c77f0f85cc546d8/images/0.39.2/es/live.png"><img src="https://raw.githubusercontent.com/pavillavic/Kopetunes/5253b77b10a48bf4667842609c77f0f85cc546d8/images/0.39.2/es/live.png" width="240" alt="Acorde actual, bajo, notas, capo e historial con una señal de prueba"></a> | **Grabadora de voz**<br><a href="https://raw.githubusercontent.com/pavillavic/Kopetunes/5253b77b10a48bf4667842609c77f0f85cc546d8/images/0.39.2/es/voice.png"><img src="https://raw.githubusercontent.com/pavillavic/Kopetunes/5253b77b10a48bf4667842609c77f0f85cc546d8/images/0.39.2/es/voice.png" width="240" alt="Forma de onda y selector entre voz original y procesada"></a> |
+
+### Inicio rápido
+
+1. Descarga y abre la APK. Si ya tienes Kopetunes, elige **Actualizar** para conservar la biblioteca.
+2. Pulsa **Analizar ejemplo**, importa audio o graba una toma.
+3. Abre la carpeta para recuperar tus análisis, tomas y mezclas.
+
 **Novedades de la versión 0.39.2.** La interfaz cambia automáticamente entre español e inglés según el idioma de Android. Si el teléfono usa otro idioma, Kopetunes se abre en inglés. Cada sesión conserva el idioma elegido para transcribir la letra. La app estrena ícono y la forma de onda conserva su tamaño al pasar al editor. La biblioteca ahora reúne los análisis, las tomas de voz y las mezclas.
 
 - **Análisis armónico.** Detecta acordes en grabaciones o archivos importados. Sobre la forma de onda puedes corregir el cifrado, ajustar los puntos de cambio, dividir o unir tramos y agrupar arpegios. También puedes repetir un pasaje, cambiar la velocidad y consultar digitaciones para guitarra, piano y ukelele con cifrado latino o anglosajón.
@@ -41,5 +75,7 @@ Kopetunes es una herramienta musical para Android que integra análisis armónic
 **Actualización desde la versión 0.38.1.** Instala la APK sobre la versión anterior para conservar la biblioteca local. Android identifica esta compilación como `0.39.2-dev` (42). Kopetunes usa el acceso a internet para consultar si hay nuevas versiones en GitHub. El audio y las sesiones se quedan en el dispositivo, salvo lo que decidas compartir.
 
 En un Galaxy S21+ con Android 15 se probaron ambos idiomas de la interfaz, la captura con micrófono, la separación de pistas, la transcripción y la recuperación de sesiones. La actualización conservó una mezcla existente. Queda pendiente medir la precisión y la latencia del detector en vivo con una guitarra real. La APK usa una firma de pruebas y requiere Android System WebView actualizado.
+
+Designed and developed by Pablo Villavicencio
 
 [Third-party notices / Avisos de terceros](https://github.com/pavillavic/Kopetunes/releases/download/v0.39.2-pruebas/THIRD-PARTY-NOTICES.txt)
