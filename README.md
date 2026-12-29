@@ -1,14 +1,24 @@
 # Kopetunes
 
-**Android 8+ · Preview 0.39.2 · English and Spanish / Inglés y español**
+**Android 8+ · Preview 0.39.5 · English and Spanish / Inglés y español**
 
-[Download the APK / Descargar la APK](https://github.com/pavillavic/Kopetunes/releases/download/v0.39.2-pruebas/Kopetunes-pruebas.apk) · [SHA-256](https://github.com/pavillavic/Kopetunes/releases/download/v0.39.2-pruebas/SHA256SUMS.txt)
+[**Download the 0.39.5 APK / Descargar la APK 0.39.5**](https://github.com/pavillavic/Kopetunes/releases/download/v0.39.5-pruebas/Kopetunes-pruebas.apk) · [Release / Versión](https://github.com/pavillavic/Kopetunes/releases/tag/v0.39.5-pruebas)
 
 [English](#english) · [Español](#español)
 
 
 
 ## English
+
+### Changelog · 0.39.2 → 0.39.5
+
+- **Voice recorder.** The effects rack is visible in the recorder. The eight-band parametric EQ lets you tune frequency, gain and Q with rotary controls. The other effects use compact knobs to leave more room for the waveform.
+- **Stem separation.** Choose Demucs ONNX for six outputs (vocals, drums, bass, guitar, piano and other instruments) or Open-Unmix for lighter processing. Once a track is separated, its filename and file-change control share a compact header above the mixer.
+- **Settings and appearance.** The gear opens audio input and output selection, quality, language and theme. Black is the default on a fresh installation. The animated startup screen introduces the new Kopetunes wordmark.
+
+### New screenshots
+
+<p><img src="images/0.39.5/en/home.png" width="230" alt="Kopetunes home in English"> <img src="images/0.39.5/en/settings.png" width="230" alt="Audio and appearance settings in English"> <img src="images/0.39.5/en/recorder.png" width="230" alt="Voice recorder effects in English"></p>
 
 Kopetunes is an Android music workstation for harmonic analysis, lyric transcription, voice recording, and stem mixing. The APK includes the audio models and processes audio on the device.
 
@@ -43,6 +53,16 @@ Kopetunes is an Android music workstation for harmonic analysis, lyric transcrip
 Both interface languages, microphone capture, stem separation, transcription, and session recovery were tested on a Galaxy S21+ running Android 15. The update preserved an existing mix. Live chord accuracy and latency with a real guitar still need field testing. This preview uses a test signing key and requires an up-to-date Android System WebView.
 
 ## Español
+
+### Historial de cambios · 0.39.2 → 0.39.5
+
+- **Grabadora.** Los efectos quedan a la vista. El ecualizador paramétrico tiene ocho bandas y perillas para ajustar la frecuencia, la ganancia y el factor Q. Los demás efectos también usan perillas para dejarle más espacio a la forma de onda.
+- **Separación de pistas.** Puedes elegir Demucs ONNX para obtener seis pistas (voz, batería, bajo, guitarra, piano y otros instrumentos) u Open-Unmix si prefieres un motor más ligero. Al terminar la separación, el nombre de la canción y el botón para cambiar de archivo ocupan una sola franja sobre el mezclador.
+- **Configuración y apariencia.** Desde el engrane puedes elegir la entrada y salida de audio, la calidad, el idioma y el tema. Una instalación nueva arranca con el tema negro y muestra el nuevo logotipo animado de Kopetunes.
+
+### Capturas nuevas
+
+<p><img src="images/0.39.5/en/home.png" width="230" alt="Kopetunes home in English"> <img src="images/0.39.5/en/settings.png" width="230" alt="Audio and appearance settings in English"> <img src="images/0.39.5/en/recorder.png" width="230" alt="Voice recorder effects in English"></p>
 
 Kopetunes es una herramienta musical para Android que integra análisis armónico, transcripción de letras, grabación de voz y mezcla por pistas. Los modelos de audio vienen incluidos en la APK y el procesamiento se realiza en el dispositivo.
 
