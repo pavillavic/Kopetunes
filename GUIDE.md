@@ -1,8 +1,14 @@
 # Kopetunes · Android feature guide
 
-**Preview 0.39.2 · English** · [Español](GUIA.md) · [Screenshots](GALLERY.md) · [Download APK](https://github.com/pavillavic/Kopetunes/releases/download/v0.39.2-pruebas/Kopetunes-pruebas.apk)
+**Preview 0.39.5 · English** · [Español](GUIA.md) · [Screenshots](GALLERY.md) · [Download APK](https://github.com/pavillavic/Kopetunes/releases/download/v0.39.5-pruebas/Kopetunes-pruebas.apk)
 
 [Start](#start) · [Chords](#chords) · [Fingering](#fingering) · [Live chords](#live-chords) · [Lyrics](#lyrics) · [Rhythm](#rhythm) · [Practice](#practice) · [Voice](#voice) · [Stems](#stems) · [Library](#library) · [Export](#export) · [Contributions](#contributions) · [Updates](#updates) · [Testing](#testing)
+
+## Settings and startup
+
+The animated Kopetunes wordmark appears at startup. A fresh installation defaults to Black. Use the gear to select Black, Dark or Light, follow the system language or choose English or Spanish, and configure recording quality and audio input and output. Available routes depend on the Android device and connected hardware.
+
+[Home / Inicio](images/0.39.5/en/home.png) · [Settings / Configuración](images/0.39.5/en/settings.png) · [Voice recorder / Grabadora](images/0.39.5/en/recorder.png) · [Mixer / Mezclador](images/0.39.5/en/mixer.png)
 
 ## Start
 
@@ -35,7 +41,7 @@ The file picker accepts WAV, MP3, M4A, FLAC and OGG. Voice recorder also lists A
 | Start, play, pause and stop | Return to the beginning, pause in place or stop and reset playback. Stop also clears the selection loop. |
 | Loop | Repeat the selected chord segment. For a whole measure, use the separate loop in **Rhythm**. |
 | Playback speed | Choose 0.6×, 0.8×, 1× or 1.25×. Slower playback helps locate a boundary without changing the chart timestamps. |
-| Speaker and volume | Mute or adjust the player. Use the four-channel mixer when you want those level changes in an exported mix. |
+| Speaker and volume | Mute or adjust the player. Use the stem mixer when you want those level changes in an exported mix. |
 
 ### Correct a chord and its timing
 
@@ -126,7 +132,7 @@ The processor works on a mono signal at 48 kHz. Use the waveform to seek. Switch
 | --- | --- |
 | Noise reduction | 0–100%. Start with automatic estimation. For a manual reference, place the cursor in half a second of room tone and choose **Use this pause**. If speech contaminates the sample, the processor can fall back to automatic detection. |
 | Breath noise, sibilance and compression | Independent 0–100% amounts for breath attenuation, de-essing and dynamic range control. |
-| Warmth, low mids, presence and air | 150 Hz, 350 Hz, 3.4 kHz and 10 kHz. Each band ranges from −6 to +6 dB in 0.5 dB steps. |
+| Eight-band parametric EQ | Select a band and adjust frequency, gain and Q with the rotary controls. The response graph shows the combined curve. |
 | Low-cut filter | Off through 160 Hz. Raise it gradually and check how much body remains in the voice. |
 | Hum | Automatic detection, off, 50 Hz or 60 Hz. The fixed settings also target the second and third harmonics. |
 | Clicks and handling | Separate switches reduce short clicks and low-frequency bumps from mic handling or plosives. |
@@ -135,18 +141,18 @@ The processor works on a mono signal at 48 kHz. Use the waveform to seek. Switch
 
 ## Stems
 
-Choose **Separate stems → Choose file**. The four Open-Unmix UMX-HQ networks work at 44.1 kHz. They estimate vocals, drums, bass and other instruments from the same input. Processing runs locally in blocks. You can cancel a separation in progress. Keep the session open until the mixer reports **Saved to library**.
+Open **Separate stems**, select the engine and choose a file. Demucs ONNX separates vocals, drums, bass, guitar, piano and other instruments. Open-Unmix UMX-HQ is the lighter four-stem option. Wait for **Saved to library** before closing the session. The compact header shows the current file and lets you replace it.
 
 **How to use the mixer**
 
-1. All four waveforms share a time ruler and playhead. Seek once to move the entire mix. Adjust each track from 0 to 100%.
+1. All waveforms share a time ruler and playhead. Seek once to move the entire mix. Adjust each track from 0 to 100%.
 2. Tap the speaker to mute or the headphones to solo. Multiple solo buttons can be active. Soloing a muted track clears its mute and vice versa. With any solo active, only the soloed tracks are heard.
 3. For an instrumental practice track, mute the vocals, adjust the rhythm section and choose **Save WAV mix**. For just the unmodified bass stem, use the download arrow on the bass row. Both outputs use 44.1 kHz, 16-bit PCM.
-4. **Reset mix** pauses playback, returns to the start, restores all four levels to 100% and clears mute and solo. Closing the song with × leaves the saved session in the library.
+4. **Reset mix** pauses playback, returns to the start, restores all levels to 100% and clears mute and solo. Closing the song with × leaves the saved session in the library.
 
 Individual exports use the signal before the mixer. If the peak level would clip, the app applies common attenuation across individual stem exports to preserve their relative levels. It calculates attenuation for the mixed export separately. The mixer reports any reduction in dB.
 
-**Technical detail.** The separator analyzes 4,096-sample windows with a 1,024-sample hop. It estimates spectral masks and reconstructs the fourth track from the residual after subtracting the first three from the input. “Other” can contain several instruments and residual sound from other parts. Overlapping sources can bleed between stems.
+**Open-Unmix technical detail.** The separator analyzes 4,096-sample windows with a 1,024-sample hop. It estimates spectral masks and reconstructs the fourth track from the residual after subtracting the first three from the input. “Other” can contain several instruments and residual sound from other parts. Overlapping sources can bleed between stems.
 
 [Separation](images/0.39.2/en/stems.png) · [Mixer](images/0.39.2/en/mix.png)
 
@@ -162,9 +168,9 @@ Tap the folder beside the theme switch. Choose a session by name, type, duration
 
 **Before closing.** Look for the green folder indicator after editing a take or chart. The mixer has its own save status. It records position on seek, pause and about every three seconds during playback. Pause at the exact point where you want to resume.
 
-**Storage.** Four stereo Float32 tracks at 44.1 kHz take about 85 MB per minute, or about 425 MB for five minutes, before overhead. Mixes longer than 20 seconds use blocks for storage and playback. Leave additional room for processing and exported files. If saving fails, free space and tap the warning or **Retry** with the song still open. Export the tracks before closing if storage remains unavailable.
+**Storage.** Four stereo Float32 tracks at 44.1 kHz take about 85 MB per minute, or about 425 MB for five minutes, before overhead. Six tracks take about 127 MB per minute. Mixes longer than 20 seconds use blocks for storage and playback. Leave additional room for processing and exported files. If saving fails, free space and tap the warning or **Retry** with the song still open. Export the tracks before closing if storage remains unavailable.
 
-**Remove a session.** The trash button asks for confirmation. Deleting a mix removes its four saved stems and settings. Export files you need before deleting a session, uninstalling the app or clearing its data. The library is stored in the app on this device. There is no cloud restore.
+**Remove a session.** The trash button asks for confirmation. Deleting a mix removes its saved stems and settings. Export files you need before deleting a session, uninstalling the app or clearing its data. The library is stored in the app on this device. There is no cloud restore.
 
 [Library](images/0.39.2/en/library.png)
 
@@ -178,7 +184,7 @@ Open **Downloads** below the analysis. Android asks for a destination. Canceling
 | WAV | Audio from the detector session. Voice and stem tools provide their own exports with the settings described above. |
 | TXT | Plain-text chord sheet, with lyrics when available. |
 | CSV | A row per segment with start and end in seconds, detected and edited symbols, basic form, review status and alternatives. |
-| JSON | Structured session analysis with timing and edits. Live listening has a separate event JSON. Neither file contains the four stem waveforms. |
+| JSON | Structured session analysis with timing and edits. Live listening has a separate event JSON. Neither file contains the stem waveforms. |
 
 Use the library to resume editing. A JSON download is not a complete audio backup. Finish or cancel lyric edits before exporting PDF or session JSON.
 
@@ -198,7 +204,7 @@ Editing or opening a review does not send audio. The Android chooser handles del
 
 ## Updates
 
-Download [Kopetunes-pruebas.apk](https://github.com/pavillavic/Kopetunes/releases/download/v0.39.2-pruebas/Kopetunes-pruebas.apk) from the release assets. Use Android 8 or later with a current Android System WebView. The installed package is `app.kopetunes.pruebas`, version `0.39.2-dev`, build 42. This preview uses a test signing key. To keep the 0.38.1 library, choose **Update** over the installed app.
+Download [Kopetunes-pruebas.apk](https://github.com/pavillavic/Kopetunes/releases/download/v0.39.5-pruebas/Kopetunes-pruebas.apk) from the release assets. Use Android 8 or later with a current Android System WebView. The installed package is `app.kopetunes.pruebas`, version `0.39.5-dev`, build 45. This preview uses a test signing key. To keep the 0.38.1 library, choose **Update** over the installed app.
 
 Microphone permission is used for recording, live chords and tuning. File import and export use Android’s system picker. The models are bundled. Audio analysis works locally without a connection.
 
@@ -206,11 +212,6 @@ At startup the app checks GitHub release metadata over the internet. The check l
 
 ## Testing
 
-| Scope | Evidence for this preview |
-| --- | --- |
-| Galaxy S21+ · Android 15 | Update from 0.38.1 retained a 4:51 mix, its four levels and its position. A new 28-second stereo sample was separated and reopened across languages with mute, solo, level and position intact. The solo mix matched the individual bass WAV byte for byte. |
-| Galaxy audio and interface | Both languages, microphone capture and release, live input, tuner input, a chord correction, voice settings, transcription of a short spoken sample, PDF and WAV exports. The final icon build was installed and the library rechecked. |
-| Local tests | 130 automated checks passed. Separate runs of the packaged interface exercised five detector exports, live JSON and voice WAV in both languages with simulated Android file handling. Update selection and prompts used simulated releases. |
-| Still to measure | Live accuracy and sustained latency with a real guitar, a full five-minute separation on the phone and an end-to-end update from this build to a newer public APK. |
+ On build 45, EQ gestures were checked on a Galaxy S21+. Automated English and Spanish voice tests reproduced the edited WAV byte for byte after restoring the session. The six-channel mixer was also tested with sample buffers, including solo and WAV export. The 0.39.2 gallery documents earlier device checks.
 
-[Back to Kopetunes](README.md#english) · [Gallery](GALLERY.md) · [Release notes](https://github.com/pavillavic/Kopetunes/releases/tag/v0.39.2-pruebas) · [Third-party notices](https://github.com/pavillavic/Kopetunes/releases/download/v0.39.2-pruebas/THIRD-PARTY-NOTICES.txt)
+[Back to Kopetunes](README.md#english) · [Gallery](GALLERY.md) · [Release notes](https://github.com/pavillavic/Kopetunes/releases/tag/v0.39.5-pruebas) · [Third-party notices](https://github.com/pavillavic/Kopetunes/releases/download/v0.39.2-pruebas/THIRD-PARTY-NOTICES.txt)

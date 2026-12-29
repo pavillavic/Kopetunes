@@ -2,6 +2,14 @@
 
 [Kopetunes](README.md) · [Complete feature guide](GUIDE.md) · [English](GALLERY.md) · [Español](GALERIA.md)
 
+## New in 0.39.5
+
+English APK interface in a mobile test environment. The mixer shows a sample six-track session.
+
+<p><img src="images/0.39.5/en/home.png" width="230" alt="Home"> <img src="images/0.39.5/en/settings.png" width="230" alt="Settings"></p><p><img src="images/0.39.5/en/recorder.png" width="230" alt="Parametric EQ and effects"> <img src="images/0.39.5/en/mixer.png" width="230" alt="Six-stem mixer"></p>
+
+## 0.39.2 reference screenshots
+
 Home captured on a Galaxy S21+ running Android 15. The other views show the APK interface in a mobile test environment with sample sessions and inputs.
 
 ## First session
