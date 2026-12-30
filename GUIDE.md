@@ -1,28 +1,28 @@
 # Kopetunes · Android feature guide
 
-**Preview 0.39.5 · English** · [Español](GUIA.md) · [Screenshots](GALLERY.md) · [Download APK](https://github.com/pavillavic/Kopetunes/releases/download/v0.39.5-pruebas/Kopetunes-pruebas.apk)
+**0.40.0** · [Kopetunes](README.md) · [Español](GUIA.md) · [Screenshots](GALLERY.md) · [Download the APK](https://github.com/pavillavic/Kopetunes/releases)
 
-[Start](#start) · [Chords](#chords) · [Fingering](#fingering) · [Live chords](#live-chords) · [Lyrics](#lyrics) · [Rhythm](#rhythm) · [Practice](#practice) · [Voice](#voice) · [Stems](#stems) · [Library](#library) · [Export](#export) · [Contributions](#contributions) · [Updates](#updates) · [Testing](#testing)
+[Settings](#settings-and-startup) · [Start](#start) · [Chords](#chords) · [Fingering](#fingering) · [Live chords](#live-chords) · [Lyrics](#lyrics) · [Rhythm](#rhythm) · [Practice](#practice) · [Voice](#voice) · [Stems](#stems) · [Library](#library) · [Export](#export) · [Contributions](#contributions) · [Updates](#updates)
 
 ## Settings and startup
 
-The animated Kopetunes wordmark appears at startup. A fresh installation defaults to Black. Use the gear to select Black, Dark or Light, follow the system language or choose English or Spanish, and configure recording quality and audio input and output. Available routes depend on the Android device and connected hardware.
+The K animation leads into **Detect**. Tap a tool or slide across **Detect**, **Record** and **Split**. As you drag, the edges of the glass lens bend the words and icons underneath. The same gesture switches between **Chords**, **Lyrics & chords** and **Rhythm** in a chart. The folder next to the gear opens your library.
 
-[Home / Inicio](images/0.39.5/en/home.png) · [Settings / Configuración](images/0.39.5/en/settings.png) · [Voice recorder / Grabadora](images/0.39.5/en/recorder.png) · [Mixer / Mezclador](images/0.39.5/en/mixer.png)
+- **Appearance.** Tap the gear to choose Black, Dark (deep blue) or Light. Follow the phone’s language or choose English or Spanish. Choose chord notation and the song language separately. Turn on **Solid panel** for an opaque Settings background.
+- **App icon.** Under **Appearance → App icon**, tap a choice to apply it. **Automatic** follows the phone’s light or dark mode even if you choose a different theme in Kopetunes. **Light** keeps Ópalo and **Dark** keeps Ónix. Dismiss the selector without choosing to keep your current icon. The home screen may take a moment to update.
+- **Audio.** The phone microphone is the default for both recording tools, including with headphones connected. Select a different available input or let Android choose for your next recording. If the selected external input disconnects, the phone microphone serves as a fallback. A brief notice shows when an audio device connects or disconnects. Tap **Detect audio devices** to refresh the list of inputs and outputs available on your phone.
+
+[Home](images/0.40.0/en/home.png) · [Settings](images/0.40.0/en/settings.png)
 
 ## Start
 
-Use **Chord detector** for a song chart or a live guitar input, **Voice recorder** for a spoken take, and **Separate stems** to work on an existing mix. The folder beside the theme switch opens all three types of saved work. You can switch tools after finishing or canceling a recording.
+| Tool | Duration | File size | Source |
+| --- | --- | --- | --- |
+| Detect | Up to 15 min | 160 MB | Microphone, demo, audio file or saved mix |
+| Record | Up to 5 min | 120 MB | Microphone, audio file or current detector take |
+| Split | Depends on available storage | 160 MB | One mono or stereo file at a time |
 
-| Tool | Duration | File size | Input |
-| --- | ---: | ---: | --- |
-| Chord detector | 15 min | 160 MB | Microphone, built-in demo or audio file |
-| Voice recorder | 5 min | 120 MB | Microphone, audio file or current detector take |
-| Separate stems | 5 min | 160 MB | One mono or stereo file at a time |
-
-The file picker accepts WAV, MP3, M4A, FLAC and OGG. Voice recorder also lists AAC. Decoding depends on the device and Android System WebView. If a file fails to open, try PCM WAV or MP3. A file within the size limit may still exceed the duration limit after decoding.
-
-**Language, notation and transcription are independent.** Android selects Spanish when the app language is Spanish and English otherwise. The sun or moon switches the light and dark themes. **Notation** switches between letter names and fixed-do syllables without transposing the audio. Choose the language of the sung words under **Lyrics & chords**. A saved analysis keeps its own selection.
+The file picker accepts WAV, MP3, M4A, FLAC and OGG. The recorder also lists AAC. Decoding depends on the device and Android System WebView. If a file fails to open, try PCM WAV or MP3. Check the duration as well as the file size for Detect and Record. Longer songs can be separated and mixed beyond five minutes.
 
 ## Chords
 
@@ -30,7 +30,15 @@ The file picker accepts WAV, MP3, M4A, FLAC and OGG. Voice recorder also lists A
 
 **Bring in your own audio.** Tap the red record button, allow microphone access and choose **Stop and analyze** when finished. **Cancel** discards the take in progress. **Import audio** opens Android’s picker. To replace the current analysis, use the plus button for a new take or import another file. Review any unsaved-change warning before continuing.
 
-**Reduce vocals for chord detection** applies Open-Unmix to a working copy so the harmony engine can focus on the backing track. The original remains available for playback and audio export. **Use original audio** skips the separation stage. Kopetunes also falls back to the original if the backing track fails to yield chords.
+### Choose an analysis
+
+| Mode | When to use it |
+| --- | --- |
+| **Quick · mix** | Analyze the original audio directly. Microphone takes use this mode. |
+| **Enhanced · reduce vocals** | If a lead vocal masks the harmony, Open-Unmix reduces it on a working copy. The original stays available for playback and export. |
+| **Advanced · stems** | Open **My mixes** for an existing separation or **Separate audio** to make one. Use the separated tracks together to analyze the song. |
+
+To analyze four or six saved stems directly, see [Chords from a mix](#chords-from-a-mix). **Notation** switches between letters and fixed-do syllables without transposing playback.
 
 ### Navigate the waveform
 
@@ -53,20 +61,20 @@ The file picker accepts WAV, MP3, M4A, FLAC and OGG. Voice recorder also lists A
 
 Finish or cancel lyric editing and transcription before changing boundaries. If the sheet has manually placed chord markers, undo that sheet edit first. This keeps the text attached to the intended segments.
 
-[Waveform](images/0.39.2/en/timeline.png) · [Chord editor](images/0.39.2/en/editor.png) · [Timing controls](images/0.39.2/en/timing.png)
+[Waveform](https://raw.githubusercontent.com/pavillavic/Kopetunes/7bfeae552504b94d005e0e135a6217c908940187/images/0.39.2/en/timeline.png) · [Chord editor](https://raw.githubusercontent.com/pavillavic/Kopetunes/7bfeae552504b94d005e0e135a6217c908940187/images/0.39.2/en/editor.png) · [Timing controls](https://raw.githubusercontent.com/pavillavic/Kopetunes/7bfeae552504b94d005e0e135a6217c908940187/images/0.39.2/en/timing.png)
 
 ## Fingering
 
 Select an instrument at the top of the detector. **Show fingering** adds a miniature diagram to each card. The diagram button opens the full guide for that chord. You can change instruments without importing the song again.
 
 - **Guitar.** Standard tuning, string names, fret positions, sounding notes and fingers 1–4. An open circle means play the open string. A cross means skip it. The panel identifies a barre or omitted fifth when relevant. **Another fingering** cycles through available positions.
-- **Inversions.** **Invert** changes the suggested bass. Inspect the new shape and bass note before applying the inversion to this segment. Closing the preview leaves the chart unchanged. A slash symbol specifies the bass explicitly.
+- **Inversions.** **Invert** changes the suggested bass. Inspect the new shape and bass note before applying the inversion to this segment. Closing the diagram leaves the chart unchanged. A slash symbol specifies the bass explicitly.
 - **Piano.** Highlighted keys show the chord, with suggested finger numbers from thumb to little finger. The guide distinguishes left- and right-hand notes when a voicing needs both hands.
 - **Ukulele.** The four strings use high-G tuning, G–C–E–A. The diagram shows open strings, frets, notes, fingers and a barre when needed.
 
 Some symbols have no playable diagram in the guide. Check the detailed symbol and its bass note in the editor.
 
-[Guitar](images/0.39.2/en/guitar.png) · [Inversion](images/0.39.2/en/inversion.png) · [Piano](images/0.39.2/en/piano.png) · [Ukulele](images/0.39.2/en/ukulele.png)
+[Guitar](https://raw.githubusercontent.com/pavillavic/Kopetunes/7bfeae552504b94d005e0e135a6217c908940187/images/0.39.2/en/guitar.png) · [Inversion](https://raw.githubusercontent.com/pavillavic/Kopetunes/7bfeae552504b94d005e0e135a6217c908940187/images/0.39.2/en/inversion.png) · [Piano](https://raw.githubusercontent.com/pavillavic/Kopetunes/7bfeae552504b94d005e0e135a6217c908940187/images/0.39.2/en/piano.png) · [Ukulele](https://raw.githubusercontent.com/pavillavic/Kopetunes/7bfeae552504b94d005e0e135a6217c908940187/images/0.39.2/en/ukulele.png)
 
 ## Live chords
 
@@ -79,7 +87,7 @@ Choose **Live chords** for a standard-tuned guitar and allow microphone use. The
 
 Live listening discards the microphone audio. For a replayable recording, use the red record button. Starting playback or the metronome ends live listening. Sending the app to the background releases the microphone.
 
-[Live panel](images/0.39.2/en/live.png) · [Event details](images/0.39.2/en/live-detail.png)
+[Live panel](https://raw.githubusercontent.com/pavillavic/Kopetunes/7bfeae552504b94d005e0e135a6217c908940187/images/0.39.2/en/live.png) · [Event details](https://raw.githubusercontent.com/pavillavic/Kopetunes/7bfeae552504b94d005e0e135a6217c908940187/images/0.39.2/en/live-detail.png)
 
 ## Lyrics
 
@@ -96,7 +104,7 @@ Open **Lyrics & chords** with a vocal recording. The demo is instrumental. Choos
 
 Tap a chord on the sheet to hear its place in the recording. Finish a draft before exporting PDF or JSON. Use TXT for a readable chart and JSON for timing data.
 
-[Transcription](images/0.39.2/en/lyrics.png) · [Editor](images/0.39.2/en/edit-lyrics.png)
+[Transcription](https://raw.githubusercontent.com/pavillavic/Kopetunes/7bfeae552504b94d005e0e135a6217c908940187/images/0.39.2/en/lyrics.png) · [Editor](https://raw.githubusercontent.com/pavillavic/Kopetunes/7bfeae552504b94d005e0e135a6217c908940187/images/0.39.2/en/edit-lyrics.png)
 
 ## Rhythm
 
@@ -112,11 +120,11 @@ The **Rhythm** tab estimates tempo and accents. The grid separates highs, mids a
 
 **Tuner.** The polyphonic tuner uses A = 440 Hz and standard guitar tuning, E2–A2–D3–G3–B3–E4. Pluck a string or strum the open strings. Check the input meter and each string’s direction and deviation in cents. Green means within ±5 cents. Try high sensitivity for a weak signal or low sensitivity when other sounds trigger readings.
 
-[Beat grid](images/0.39.2/en/rhythm.png) · [Metronome](images/0.39.2/en/metronome.png) · [Tuner](images/0.39.2/en/tuner.png)
+[Beat grid](https://raw.githubusercontent.com/pavillavic/Kopetunes/7bfeae552504b94d005e0e135a6217c908940187/images/0.39.2/en/rhythm.png) · [Metronome](https://raw.githubusercontent.com/pavillavic/Kopetunes/7bfeae552504b94d005e0e135a6217c908940187/images/0.39.2/en/metronome.png) · [Tuner](https://raw.githubusercontent.com/pavillavic/Kopetunes/7bfeae552504b94d005e0e135a6217c908940187/images/0.39.2/en/tuner.png)
 
 ## Voice
 
-Open **Voice recorder**. Choose **Record voice**, **Import audio** or **Use current take** to bring in audio already open in the chord detector. Leave a short pause before speaking if you plan to sample the background. The input meter shows the signal in dB and warns about high peaks. Stop to process the take or cancel to discard it.
+Open **Record**. Choose **Record voice**, **Import audio** or **Use current take** to bring in audio already open in the chord detector. Leave a short pause before speaking if you plan to sample the background. The input meter shows the signal in dB and warns about high peaks. Stop to process the take or cancel to discard it.
 
 The processor works on a mono signal at 48 kHz. Use the waveform to seek. Switch between **Original** and **Processed** to compare the same phrase. If the processor reports too little speech, listen to both versions before exporting.
 
@@ -133,46 +141,70 @@ The processor works on a mono signal at 48 kHz. Use the waveform to seek. Switch
 | Noise reduction | 0–100%. Start with automatic estimation. For a manual reference, place the cursor in half a second of room tone and choose **Use this pause**. If speech contaminates the sample, the processor can fall back to automatic detection. |
 | Breath noise, sibilance and compression | Independent 0–100% amounts for breath attenuation, de-essing and dynamic range control. |
 | Eight-band parametric EQ | Select a band and adjust frequency, gain and Q with the rotary controls. The response graph shows the combined curve. |
-| Low-cut filter | Off through 160 Hz. Raise it gradually and check how much body remains in the voice. |
 | Hum | Automatic detection, off, 50 Hz or 60 Hz. The fixed settings also target the second and third harmonics. |
 | Clicks and handling | Separate switches reduce short clicks and low-frequency bumps from mic handling or plosives. |
 
-[Recorder](images/0.39.2/en/voice.png) · [Noise controls](images/0.39.2/en/filters.png) · [EQ and output](images/0.39.2/en/eq.png)
+### Choose and lock an EQ curve
+
+1. Start with **Studio** or **Flat**. For speech, choose **Podcast**, **Voice-over** or **Interview**. For tone, try **Warm voice**, **Clear voice**, **Softer S sounds** or **Less bass**. **Phone mic** and **Outdoors** address recording conditions. For music, choose **Singing**, **Acoustic guitar** or **Piano**.
+2. Drag a colored point or use the knobs and numeric fields. Frequency spans 20 Hz to 20 kHz. Gain runs from −12 to +12 dB on bands with gain. Q ranges from 0.2 to 10. A higher Q narrows the affected range.
+3. Tap **Lock** so you can scroll across the graph without moving a band. Kopetunes remembers the lock. Tap **Unlock** to edit again, change presets or reset the EQ. **Reset** returns the EQ to **Studio**. Choose **Flat** for a neutral curve.
+4. Tap **Apply changes** and switch between **Original** and **Processed** to hear the result.
+
+[Recorder and EQ](images/0.40.0/en/recorder.png)
 
 ## Stems
 
-Open **Separate stems**, select the engine and choose a file. Demucs ONNX separates vocals, drums, bass, guitar, piano and other instruments. Open-Unmix UMX-HQ is the lighter four-stem option. Wait for **Saved to library** before closing the session. The compact header shows the current file and lets you replace it.
+Open **Split**. Tap the engine row to reveal the settings before importing a file. Tap it again to fold the controls away.
+
+| Engine | Output | Processing |
+| --- | --- | --- |
+| Demucs mobile | Vocals, drums, bass, guitar, piano and other | 3.9-second windows |
+| Demucs full | The same six parts | 7.8-second windows, with more memory required |
+| Open-Unmix | Vocals, drums, bass and other | Four tracks to process and store |
+
+**CPU.** Eco, Normal and Turbo request two, three and five threads respectively. Normal is the default. Actual CPU use depends on the phone and its temperature. For Demucs full, **Automatic** starts with ONNX and uses timing information for the options you have run. Depending on the device, you can also select ONNX or C++ on the CPU, or Vulkan for CPU and GPU processing. Vulkan can fall back to the CPU.
+
+**Quality options.** With Demucs full, center the last window, shift the starting point by up to half a second, normalize the signal or overlap adjacent windows by 25%. Overlap blends transitions and requires additional processing.
+
+Import the song. Android reads the audio and writes the separated tracks progressively. Check [storage requirements](#library) before starting a long song. Wait for **Saved to library** before closing the session.
+
+[Engine and CPU settings](images/0.40.0/en/stems.png) · [Six-stem mixer](images/0.40.0/en/mixer.png)
+
+Each track has a waveform and a matching level slider. Vocals are blue, drums violet, bass mint, guitar pink, piano cyan and other instruments orange. “Other” can include several instruments.
 
 **How to use the mixer**
 
 1. All waveforms share a time ruler and playhead. Seek once to move the entire mix. Adjust each track from 0 to 100%.
 2. Tap the speaker to mute or the headphones to solo. Multiple solo buttons can be active. Soloing a muted track clears its mute and vice versa. With any solo active, only the soloed tracks are heard.
-3. For an instrumental practice track, mute the vocals, adjust the rhythm section and choose **Save WAV mix**. For just the unmodified bass stem, use the download arrow on the bass row. Both outputs use 44.1 kHz, 16-bit PCM.
-4. **Reset mix** pauses playback, returns to the start, restores all levels to 100% and clears mute and solo. Closing the song with × leaves the saved session in the library.
+3. For an instrumental practice track, mute the vocals, adjust the rhythm section and choose **Save WAV mix**. For just the unmodified bass stem, use the download arrow on the bass row. Under **Settings → Mix and stem export**, choose 16-bit or 24-bit PCM for both WAV exports at 44.1 kHz.
+4. **Reset** in the mixer pauses playback, returns to the start, restores all levels to 100% and clears mute and solo. Closing the song with × leaves the saved session in the library.
 
 Individual exports use the signal before the mixer. If the peak level would clip, the app applies common attenuation across individual stem exports to preserve their relative levels. It calculates attenuation for the mixed export separately. The mixer reports any reduction in dB.
 
-**Open-Unmix technical detail.** The separator analyzes 4,096-sample windows with a 1,024-sample hop. It estimates spectral masks and reconstructs the fourth track from the residual after subtracting the first three from the input. “Other” can contain several instruments and residual sound from other parts. Overlapping sources can bleed between stems.
+### Chords from a mix
 
-[Separation](images/0.39.2/en/stems.png) · [Mixer](images/0.39.2/en/mix.png)
+Open a saved mix and tap **Detect chords from stems**. This uses the separated audio regardless of mute, solo or slider positions. Keep the levels you use for practice. The detector considers the accompaniment and original mix, uses bass and vocal information to compare chord readings, and uses drums for pulse and accents. It can show an estimated key when the evidence is clear.
+
+The chart is a separate session. The original mix stays in the library. The 15-minute limit for chord analysis still applies.
 
 ## Library
 
-Tap the folder beside the theme switch. Choose a session by name, type, duration and date. The library inside **Separate stems** narrows the list to saved mixes and shows their storage use. Opening the app starts on the detector. Reopen saved work from the folder.
+Tap the folder next to Settings. Choose a session by name, type, duration and date. The library inside **Split** narrows the list to saved mixes and shows their storage use. Opening the app starts on the detector. Reopen saved work from the folder.
 
 | Session | What comes back |
 | --- | --- |
 | Chords | Audio, waveform, original and corrected chords, boundaries, notation, detail level, playhead, lyrics, draft text and transcription language. The demo becomes a saved session when edited. |
 | Voice | Source audio, processing profile, custom parameters, reference pause, duration mode, comparison selection and playhead. The app processes the source again with the saved settings. |
-| Stems | Four Float32 tracks plus levels, mutes, solos and position. The mixer reopens paused without repeating separation. Each new separation creates a separate entry. |
+| Stems | Four or six stems plus levels, mutes, solos and position. The mixer reopens paused without repeating separation. Each new separation creates a separate entry. |
 
 **Before closing.** Look for the green folder indicator after editing a take or chart. The mixer has its own save status. It records position on seek, pause and about every three seconds during playback. Pause at the exact point where you want to resume.
 
-**Storage.** Four stereo Float32 tracks at 44.1 kHz take about 85 MB per minute, or about 425 MB for five minutes, before overhead. Six tracks take about 127 MB per minute. Mixes longer than 20 seconds use blocks for storage and playback. Leave additional room for processing and exported files. If saving fails, free space and tap the warning or **Retry** with the song still open. Export the tracks before closing if storage remains unavailable.
+**Storage.** At 44.1 kHz, ten minutes of stereo stems take about 847 MB for four tracks or 1.27 GB for six. Allow roughly 1.19 GB or 1.62 GB respectively to start processing that length, plus room for WAV exports. If saving fails, free space and tap **Retry** while the song is open. Export the tracks before closing if you still cannot save.
 
 **Remove a session.** The trash button asks for confirmation. Deleting a mix removes its saved stems and settings. Export files you need before deleting a session, uninstalling the app or clearing its data. The library is stored in the app on this device. There is no cloud restore.
 
-[Library](images/0.39.2/en/library.png)
+[Library](https://raw.githubusercontent.com/pavillavic/Kopetunes/7bfeae552504b94d005e0e135a6217c908940187/images/0.39.2/en/library.png)
 
 ## Export
 
@@ -192,7 +224,7 @@ Use the library to resume editing. A JSON download is not a complete audio backu
 
 **Help us improve** is optional. After analyzing at least three seconds of authorized audio, choose what to review.
 
-- **Review clip** previews a mono excerpt up to 30 seconds long. Takes of 10 seconds or less use the entire available audio. This option excludes chord annotations.
+- **Review clip** plays a mono excerpt up to 30 seconds long. Takes of 10 seconds or less use the entire available audio. This option excludes chord annotations.
 - **Review correction** appears for an eligible edited chord. Review the detected and corrected symbols, the excerpt, the timing and the optional instrument.
 - **Review full take** includes mono audio, the detected chart, segment timing and your edits. Review changes before deciding whether to share.
 
@@ -200,18 +232,8 @@ Only contribute recordings you have permission to share. Confirm consent to enab
 
 Editing or opening a review does not send audio. The Android chooser handles delivery. Kopetunes cannot confirm receipt or retract a recipient’s copy. Temporary sharing files expire after 24 hours and are cleaned up on a subsequent launch or contribution. Review and training are separate from the app.
 
-[Downloads](images/0.39.2/en/exports.png) · [Clip](images/0.39.2/en/clip.png) · [Correction](images/0.39.2/en/correction.png) · [Full take](images/0.39.2/en/consent.png)
+[Downloads](https://raw.githubusercontent.com/pavillavic/Kopetunes/7bfeae552504b94d005e0e135a6217c908940187/images/0.39.2/en/exports.png) · [Clip](https://raw.githubusercontent.com/pavillavic/Kopetunes/7bfeae552504b94d005e0e135a6217c908940187/images/0.39.2/en/clip.png) · [Correction](https://raw.githubusercontent.com/pavillavic/Kopetunes/7bfeae552504b94d005e0e135a6217c908940187/images/0.39.2/en/correction.png) · [Full take](https://raw.githubusercontent.com/pavillavic/Kopetunes/7bfeae552504b94d005e0e135a6217c908940187/images/0.39.2/en/consent.png)
 
 ## Updates
 
-Download [Kopetunes-pruebas.apk](https://github.com/pavillavic/Kopetunes/releases/download/v0.39.5-pruebas/Kopetunes-pruebas.apk) from the release assets. Use Android 8 or later with a current Android System WebView. The installed package is `app.kopetunes.pruebas`, version `0.39.5-dev`, build 45. This preview uses a test signing key. To keep the 0.38.1 library, choose **Update** over the installed app.
-
-Microphone permission is used for recording, live chords and tuning. File import and export use Android’s system picker. The models are bundled. Audio analysis works locally without a connection.
-
-At startup the app checks GitHub release metadata over the internet. The check looks for a newer numbered release with the expected APK, including eligible previews. **Open GitHub** leads to the release page. Download the APK there and confirm installation in Android. **Later** dismisses the notice for that version. If you change your mind, open [Releases](https://github.com/pavillavic/Kopetunes/releases). A failed check leaves the local tools available.
-
-## Testing
-
- On build 45, EQ gestures were checked on a Galaxy S21+. Automated English and Spanish voice tests reproduced the edited WAV byte for byte after restoring the session. The six-channel mixer was also tested with sample buffers, including solo and WAV export. The 0.39.2 gallery documents earlier device checks.
-
-[Back to Kopetunes](README.md#english) · [Gallery](GALLERY.md) · [Release notes](https://github.com/pavillavic/Kopetunes/releases/tag/v0.39.5-pruebas) · [Third-party notices](https://github.com/pavillavic/Kopetunes/releases/download/v0.39.2-pruebas/THIRD-PARTY-NOTICES.txt)
+Kopetunes runs on ARM64 Android devices with Android 8 or later. Keep Android System WebView current. Open [Releases](https://github.com/pavillavic/Kopetunes/releases) and download the APK under **Assets**. To keep your library, install over the previous version and choose **Update**. Kopetunes checks GitHub for release information at startup.
