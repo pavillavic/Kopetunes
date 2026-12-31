@@ -9,7 +9,7 @@
 
 <p align="center"><a href="https://github.com/pavillavic/Kopetunes/releases/download/v0.40.3/Kopetunes-pruebas.apk"><img width="214" src="images/brand/download-es.svg" alt="Descargar APK"></a></p>
 
-<p align="center"><img height="21" src="images/brand/badges/version-es.svg" alt="0.40.3"> <img height="21" src="images/brand/badges/platform-es.svg" alt="Android 8+ · ARM64"> <img height="21" src="images/brand/badges/apk-es.svg" alt="APK 369.5 MB"> <img height="21" src="images/brand/badges/license-es.svg" alt="Freeware"> <img height="21" src="images/brand/badges/phase-es.svg" alt="Estable"> <img height="21" src="images/brand/badges/languages-es.svg" alt="2 idiomas"></p>
+<p align="center"><img height="23" src="images/brand/badges/version-es.svg" alt="Versión 0.40.3"> <img height="23" src="images/brand/badges/platform-es.svg" alt="Plataforma Android 8+ · ARM64"> <img height="23" src="images/brand/badges/apk-es.svg" alt="APK 369.5 MB"> <img height="23" src="images/brand/badges/license-es.svg" alt="Licencia Freeware"> <img height="23" src="images/brand/badges/phase-es.svg" alt="Estado Estable"> <img height="23" src="images/brand/badges/languages-es.svg" alt="2 idiomas"></p>
 
 [Capturas](GALLERY.es.md) · [Manual](MANUAL.es.md) · [Historial](CHANGELOG.es.md) · [Notas de la versión](https://github.com/pavillavic/Kopetunes/releases/tag/v0.40.3)
 
