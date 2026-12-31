@@ -1,46 +1,78 @@
 <p align="center"><a href="GALLERY.md">English</a> · <strong>Español</strong></p>
 
-[Kopetunes](README.es.md) · [Manual](MANUAL.es.md) · [Historial](CHANGELOG.es.md) · [Notas de la versión](https://github.com/pavillavic/Kopetunes/releases/tag/v0.40.3)
+[Kopetunes](README.es.md) · [Manual](MANUAL.es.md) · [Historial](CHANGELOG.es.md) · [Notas de la versión](https://github.com/pavillavic/Kopetunes/releases/tag/v0.40.4)
 
-# Galería de Kopetunes 0.40.3
+# Galería de Kopetunes 0.40.4
 
 Toca una captura para ampliarla. La interfaz está en inglés. Los ejemplos de Multipista y del mezclador usan datos de audio simulados.
 
-[Multipista](#multipista) · [Grabación y entradas](#grabación-y-entradas) · [Reproducción y análisis](#reproducción-y-análisis) · [Voz y separación](#voz-y-separación) · [Configuración y ayuda](#configuración-y-ayuda) · [Kopetunes 0.40.0](#kopetunes-0400) · [Versiones anteriores](#versiones-anteriores) · [Capturas de referencia de la versión 0.39.2](#capturas-de-referencia-de-la-versión-0392)
+[Multipista](#multipista) · [Efectos por pista](#efectos-por-pista) · [Grabación y entradas](#grabación-y-entradas) · [Reproducción y análisis](#reproducción-y-análisis) · [Voz y separación](#voz-y-separación) · [Configuración y ayuda](#configuración-y-ayuda) · [Kopetunes 0.40.3](#kopetunes-0403) · [Kopetunes 0.40.0](#kopetunes-0400) · [Versiones anteriores](#versiones-anteriores) · [Capturas de referencia de la versión 0.39.2](#capturas-de-referencia-de-la-versión-0392)
 
 ## Multipista
 
 | Pistas en filas horizontales | Pistas en columnas verticales | Compás y acentos |
 | :---: | :---: | :---: |
-| <a href="images/0.40.3/en/rows.png"><img width="232" src="images/0.40.3/en/rows.png" alt="Pistas en filas horizontales"></a> | <a href="images/0.40.3/en/columns.png"><img width="232" src="images/0.40.3/en/columns.png" alt="Pistas en columnas verticales"></a> | <a href="images/0.40.3/en/meter.png"><img width="232" src="images/0.40.3/en/meter.png" alt="Compás y acentos"></a> |
+| <a href="images/0.40.4/en/rows.png"><img width="232" src="images/0.40.4/en/rows.png" alt="Pistas en filas horizontales"></a> | <a href="images/0.40.4/en/columns.png"><img width="232" src="images/0.40.4/en/columns.png" alt="Pistas en columnas verticales"></a> | <a href="images/0.40.4/en/meter.png"><img width="232" src="images/0.40.4/en/meter.png" alt="Compás y acentos"></a> |
+
+## Efectos por pista
+
+| EQ de la pista de voz | Compresión y limpieza | Original y procesada |
+| :---: | :---: | :---: |
+| <a href="images/0.40.4/en/eq.png"><img width="232" src="images/0.40.4/en/eq.png" alt="EQ de la pista de voz"></a> | <a href="images/0.40.4/en/fx.png"><img width="232" src="images/0.40.4/en/fx.png" alt="Compresión y limpieza"></a> | <a href="images/0.40.4/en/compare.png"><img width="232" src="images/0.40.4/en/compare.png" alt="Original y procesada"></a> |
+
+| Zoom de la línea de tiempo | Elimina una grabación | Guía de efectos por pista |
+| :---: | :---: | :---: |
+| <a href="images/0.40.4/en/zoom.png"><img width="232" src="images/0.40.4/en/zoom.png" alt="Zoom de la línea de tiempo"></a> | <a href="images/0.40.4/en/delete.png"><img width="232" src="images/0.40.4/en/delete.png" alt="Elimina una grabación"></a> | <a href="images/0.40.4/en/guide-fx.png"><img width="232" src="images/0.40.4/en/guide-fx.png" alt="Guía de efectos por pista"></a> |
 
 ## Grabación y entradas
 
 | Ajustes de pista | Entrada y monitoreo | Grabación de una toma |
 | :---: | :---: | :---: |
-| <a href="images/0.40.3/en/controls.png"><img width="232" src="images/0.40.3/en/controls.png" alt="Ajustes de pista"></a> | <a href="images/0.40.3/en/monitor.png"><img width="232" src="images/0.40.3/en/monitor.png" alt="Entrada y monitoreo"></a> | <a href="images/0.40.3/en/record.png"><img width="232" src="images/0.40.3/en/record.png" alt="Grabación de una toma"></a> |
+| <a href="images/0.40.4/en/controls.png"><img width="232" src="images/0.40.4/en/controls.png" alt="Ajustes de pista"></a> | <a href="images/0.40.4/en/monitor.png"><img width="232" src="images/0.40.4/en/monitor.png" alt="Entrada y monitoreo"></a> | <a href="images/0.40.4/en/record.png"><img width="232" src="images/0.40.4/en/record.png" alt="Grabación de una toma"></a> |
 
 ## Reproducción y análisis
 
 | Reproducción y edición | Detector de acordes | Acordes y digitaciones |
 | :---: | :---: | :---: |
-| <a href="images/0.40.3/en/review.png"><img width="232" src="images/0.40.3/en/review.png" alt="Reproducción y edición"></a> | <a href="images/0.40.3/en/home.png"><img width="232" src="images/0.40.3/en/home.png" alt="Detector de acordes"></a> | <a href="images/0.40.3/en/analysis.png"><img width="232" src="images/0.40.3/en/analysis.png" alt="Acordes y digitaciones"></a> |
+| <a href="images/0.40.4/en/review.png"><img width="232" src="images/0.40.4/en/review.png" alt="Reproducción y edición"></a> | <a href="images/0.40.4/en/home.png"><img width="232" src="images/0.40.4/en/home.png" alt="Detector de acordes"></a> | <a href="images/0.40.4/en/analysis.png"><img width="232" src="images/0.40.4/en/analysis.png" alt="Acordes y digitaciones"></a> |
 
 ## Voz y separación
 
 | Voz y ecualizador paramétrico | Motor y uso de CPU | Mezclador de pistas |
 | :---: | :---: | :---: |
-| <a href="images/0.40.3/en/recorder.png"><img width="232" src="images/0.40.3/en/recorder.png" alt="Voz y ecualizador paramétrico"></a> | <a href="images/0.40.3/en/stems.png"><img width="232" src="images/0.40.3/en/stems.png" alt="Motor y uso de CPU"></a> | <a href="images/0.40.3/en/mixer.png"><img width="232" src="images/0.40.3/en/mixer.png" alt="Mezclador de pistas"></a> |
+| <a href="images/0.40.4/en/recorder.png"><img width="232" src="images/0.40.4/en/recorder.png" alt="Voz y ecualizador paramétrico"></a> | <a href="images/0.40.4/en/stems.png"><img width="232" src="images/0.40.4/en/stems.png" alt="Motor y uso de CPU"></a> | <a href="images/0.40.4/en/mixer.png"><img width="232" src="images/0.40.4/en/mixer.png" alt="Mezclador de pistas"></a> |
 
 ## Configuración y ayuda
 
 | Apariencia | Ayuda y actualizaciones | Recorrido visual |
 | :---: | :---: | :---: |
-| <a href="images/0.40.3/en/settings.png"><img width="232" src="images/0.40.3/en/settings.png" alt="Apariencia"></a> | <a href="images/0.40.3/en/help.png"><img width="232" src="images/0.40.3/en/help.png" alt="Ayuda y actualizaciones"></a> | <a href="images/0.40.3/en/tour.png"><img width="232" src="images/0.40.3/en/tour.png" alt="Recorrido visual"></a> |
+| <a href="images/0.40.4/en/settings.png"><img width="232" src="images/0.40.4/en/settings.png" alt="Apariencia"></a> | <a href="images/0.40.4/en/help.png"><img width="232" src="images/0.40.4/en/help.png" alt="Ayuda y actualizaciones"></a> | <a href="images/0.40.4/en/tour.png"><img width="232" src="images/0.40.4/en/tour.png" alt="Recorrido visual"></a> |
 
 ---
 
 Las capturas históricas muestran las interfaces de versiones anteriores.
+
+## Kopetunes 0.40.3
+
+| Pistas en filas horizontales | Pistas en columnas verticales | Compás y acentos |
+| :---: | :---: | :---: |
+| <a href="images/0.40.3/en/rows.png"><img width="232" src="images/0.40.3/en/rows.png" alt="Pistas en filas horizontales"></a> | <a href="images/0.40.3/en/columns.png"><img width="232" src="images/0.40.3/en/columns.png" alt="Pistas en columnas verticales"></a> | <a href="images/0.40.3/en/meter.png"><img width="232" src="images/0.40.3/en/meter.png" alt="Compás y acentos"></a> |
+
+| Ajustes de pista | Entrada y monitoreo | Grabación de una toma |
+| :---: | :---: | :---: |
+| <a href="images/0.40.3/en/controls.png"><img width="232" src="images/0.40.3/en/controls.png" alt="Ajustes de pista"></a> | <a href="images/0.40.3/en/monitor.png"><img width="232" src="images/0.40.3/en/monitor.png" alt="Entrada y monitoreo"></a> | <a href="images/0.40.3/en/record.png"><img width="232" src="images/0.40.3/en/record.png" alt="Grabación de una toma"></a> |
+
+| Reproducción y edición | Detector de acordes | Acordes y digitaciones |
+| :---: | :---: | :---: |
+| <a href="images/0.40.3/en/review.png"><img width="232" src="images/0.40.3/en/review.png" alt="Reproducción y edición"></a> | <a href="images/0.40.3/en/home.png"><img width="232" src="images/0.40.3/en/home.png" alt="Detector de acordes"></a> | <a href="images/0.40.3/en/analysis.png"><img width="232" src="images/0.40.3/en/analysis.png" alt="Acordes y digitaciones"></a> |
+
+| Voz y ecualizador paramétrico | Motor y uso de CPU | Mezclador de pistas |
+| :---: | :---: | :---: |
+| <a href="images/0.40.3/en/recorder.png"><img width="232" src="images/0.40.3/en/recorder.png" alt="Voz y ecualizador paramétrico"></a> | <a href="images/0.40.3/en/stems.png"><img width="232" src="images/0.40.3/en/stems.png" alt="Motor y uso de CPU"></a> | <a href="images/0.40.3/en/mixer.png"><img width="232" src="images/0.40.3/en/mixer.png" alt="Mezclador de pistas"></a> |
+
+| Apariencia | Ayuda y actualizaciones | Recorrido visual |
+| :---: | :---: | :---: |
+| <a href="images/0.40.3/en/settings.png"><img width="232" src="images/0.40.3/en/settings.png" alt="Apariencia"></a> | <a href="images/0.40.3/en/help.png"><img width="232" src="images/0.40.3/en/help.png" alt="Ayuda y actualizaciones"></a> | <a href="images/0.40.3/en/tour.png"><img width="232" src="images/0.40.3/en/tour.png" alt="Recorrido visual"></a> |
 
 ## Kopetunes 0.40.0
 

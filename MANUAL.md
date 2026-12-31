@@ -1,10 +1,10 @@
 <p align="center"><strong>English</strong> · <a href="MANUAL.es.md">Español</a></p>
 
-[Kopetunes](README.md) · [Screenshots](GALLERY.md) · [Changelog](CHANGELOG.md) · [Release notes](https://github.com/pavillavic/Kopetunes/releases/tag/v0.40.3)
+[Kopetunes](README.md) · [Screenshots](GALLERY.md) · [Changelog](CHANGELOG.md) · [Release notes](https://github.com/pavillavic/Kopetunes/releases/tag/v0.40.4)
 
-# Kopetunes 0.40.3 user manual
+# Kopetunes 0.40.4 user manual
 
-[Settings and startup](#settings-and-startup) · [Start](#start) · [Multitrack](#multitrack) · [Custom time signatures](#custom-time-signatures) · [Chords](#chords) · [Fingering](#fingering) · [Live chords](#live-chords) · [Lyrics](#lyrics) · [Rhythm](#rhythm) · [Practice](#practice) · [Voice](#voice) · [Stems](#stems) · [Library](#library) · [Export](#export) · [Contributions](#contributions) · [Updates](#updates) · [Troubleshooting](#troubleshooting)
+[Settings and startup](#settings-and-startup) · [Start](#start) · [Multitrack](#multitrack) · [Track effects](#track-effects) · [Custom time signatures](#custom-time-signatures) · [Chords](#chords) · [Fingering](#fingering) · [Live chords](#live-chords) · [Lyrics](#lyrics) · [Rhythm](#rhythm) · [Practice](#practice) · [Voice](#voice) · [Stems](#stems) · [Library](#library) · [Export](#export) · [Contributions](#contributions) · [Updates](#updates) · [Troubleshooting](#troubleshooting)
 
 ## Settings and startup
 
@@ -16,7 +16,7 @@ On first launch, follow the **Visual guide**. Use **Next**, **Previous** and **M
 - **App icon.** Under **Appearance → App icon**, tap a choice to apply it. **Automatic** follows the phone’s light or dark mode even if you choose a different theme in Kopetunes. **Light** keeps Ópalo and **Dark** keeps Ónix. Dismiss the selector without choosing to keep your current icon. The home screen may take a moment to update.
 - **Audio.** Detect and Voice use the phone microphone by default, including with headphones connected. Select a different available input or let Android choose for your next recording. If the selected external input disconnects, the phone microphone serves as a fallback. A brief notice shows when an audio device connects or disconnects. Tap **Detect audio devices** to refresh the list of inputs and outputs available on your phone.
 
-[Detect](images/0.40.3/en/home.png) · [Settings](images/0.40.3/en/settings.png)
+[Detect](images/0.40.4/en/home.png) · [Settings](images/0.40.4/en/settings.png)
 
 ## Start
 
@@ -34,7 +34,7 @@ The file picker accepts WAV, MP3, M4A, FLAC and OGG. The recorder also lists AAC
 ### Record guitar first, then vocals
 
 1. Connect wired headphones. Open **Record → Multitrack**. Tap the input control to choose **Audio input**. Leave the phone microphone selected if you want to sing into the phone.
-2. Select an empty track. **R** arms a track for recording. Leave only that track armed. Tap the red button, allow microphone access and play your guitar. Tap again to stop. Wait for **Saved to library**.
+2. Select an empty track. **R** arms a track for recording. Leave only that track armed. Tap the red button, allow microphone access and play your guitar. Tap again to stop. The session saves automatically.
 3. Tap **+** to add a new track. Check that **R** is active on the empty track only. Leave the guitar audible. Turn off **M** on the guitar and clear any **S** selections.
 4. Tap **Return to start** and record your vocal. Kopetunes plays the earlier take as you record. Leave **Monitor** set to **Off** to hear the guitar without feeding the live microphone into your headphones.
 5. Stop, return to the start and press play. Adjust **Volume** and **Pan** for each track. Use **Export mix** to save the result.
@@ -48,13 +48,30 @@ For simultaneous recording, select a multichannel input and assign a different *
 ### Edit a project
 
 - **Horizontal · Rows** moves time from left to right. **Vertical · Columns** moves time down the screen. Switch while playing to keep the same position. Tap the timeline to seek.
-- Open a track’s settings to rename it, change **Volume** (0–125%) and **Pan**, or toggle **Filter & compression**. **M** mutes a track. **S** isolates the selected tracks.
+- Open a track’s settings to rename it, change **Volume** (0–125%) and **Pan**, or use **Filter & compression** before applying track effects. **M** mutes a track. **S** isolates the selected tracks.
 - Use **Position (s)** to move a take. Set **Trim start** and **Trim end** to shorten it. **Duplicate** makes a copy. Place the playhead inside a take and choose **Split here** to put its second part on a new track. Use **Delete track** to remove a track.
 - **Undo** and **Redo** cover up to 20 edits in the open project. Reopening a project clears this history. Keep Kopetunes in the foreground while recording. Leaving the app stops capture.
 - Open **Project** (⋯) to name your work, choose **New project** or **Import audio**. Open the folder to resume a saved project. Wait for saving to finish before leaving.
 - **Export mix** uses the audible tracks. **Export track** renders the selected track with its position and settings, even if muted or excluded by a solo. Both save 48 kHz, 16-bit stereo WAV files. The renderer lowers excessive peaks to avoid clipping.
 
-**Project limits.** Each mono or stereo import can be up to 160 MB. Tracks and undo history share a budget of 33,554,432 channel samples, about 11 minutes 39 seconds for a single mono stream at 48 kHz. Stereo or overlapping takes use that budget faster. The rendered timeline can span up to 700 seconds.
+**Project limits.** Each mono or stereo import can be up to 160 MB. Tracks and undo history share a budget of 33,554,432 channel samples, about 11 minutes 39 seconds for a single mono stream at 48 kHz. Originals, processed copies, stereo takes and undo history all count toward that limit. The rendered timeline can span up to 700 seconds.
+
+### Zoom and track controls
+
+- Spread two fingers on the waveform to zoom in. Pinch to zoom out. Move both fingers together to pan. Tap the zoom factor beside the clock to see the full session again. On a keyboard, focus the timeline and press **+**, **−** or **0**.
+- Select the track by name. Tap **−** beside **+** to remove it. An empty track disappears immediately. If it contains audio, check the name and choose **Delete track** or **Cancel**. Removing the last track leaves one empty track. **Undo** brings back the previous state while the session is open.
+- If recording does not start, tap **+** or choose an empty track, turn on **R** and press the red button again. Tracks with audio are protected from recording over them.
+
+## Track effects
+
+1. **Start in Voice or Multitrack.** After recording with the microphone in **Voice**, switch to **Multitrack**. The latest new take appears once at the start of the open session, using the initial empty track or a new track. If **Processed** is selected and ready, the original comes along too. Files opened in Voice and saved takes reopened from the library do not transfer automatically. Use **Project → Import audio** for a file.
+2. Stop playback and turn **Monitor** off. Select a track with audio and tap **EQ & effects**. Check the name and color in the header. These controls apply to the recorded audio. The live monitor has its own settings.
+3. Choose a **Profile** and **Duration**. **Sync** keeps the timing of the other parts. **Reel** shortens pauses on this track only, so later phrases may shift. In **Parametric EQ**, tap **Unlock** to change the [preset or individual bands](#choose-and-lock-an-eq-curve). The EQ and **Voice processing** switches operate independently.
+4. Adjust **Noise**, **Breaths**, **De-esser**, **Compression** and **Hum**. Set **Reduce clicks** and **Reduce mic handling noise and plosives** as needed. To sample noise, place the playhead in half a second of room tone before opening the panel, then tap **Use this pause**. **Reset profile** restores the profile settings.
+5. Tap **Apply changes** and wait for the panel to close, or tap **Cancel** to keep the previous settings. Each edit starts from the original recording. The full effect chain replaces the quick **Filter & compression** setting.
+6. Tap the track name beside its volume slider. Switch between **Original** and **Processed**, then press play. Both WAV export options use the selected version. If you run out of memory, export the mix and start another project. Find **Shape each track** under **Settings → Help → Visual guide → Index**.
+
+[Channel EQ](images/0.40.4/en/eq.png) · [Processing](images/0.40.4/en/fx.png) · [Compare versions](images/0.40.4/en/compare.png) · [Zoom](images/0.40.4/en/zoom.png)
 
 ## Custom time signatures
 
@@ -179,14 +196,14 @@ The processor works on a mono signal at 48 kHz. Use the waveform to seek. Switch
 
 ### Choose and lock an EQ curve
 
-The EQ starts locked. The dimmed knobs indicate that you can scroll safely. Tap **Unlock** before making changes.
+The EQ starts locked. A bubble points to **Unlock** when you try to move a locked control. Turning off the EQ dims the colored dots. The dimmed knobs indicate that you can scroll safely. Tap **Unlock** before making changes.
 
 1. Start with **Studio** or **Flat**. For speech, choose **Podcast**, **Voice-over** or **Interview**. For tone, try **Warm voice**, **Clear voice**, **Softer S sounds** or **Less bass**. **Phone mic** and **Outdoors** address recording conditions. For music, choose **Singing**, **Acoustic guitar** or **Piano**.
 2. Drag a colored point or use the knobs and numeric fields. Frequency spans 20 Hz to 20 kHz. Gain runs from −12 to +12 dB on bands with gain. Q ranges from 0.2 to 10. A higher Q narrows the affected range.
 3. Tap **Lock** so you can scroll across the graph without moving a band. Kopetunes remembers the lock. Tap **Unlock** to edit again, change presets or reset the EQ. **Reset** returns the EQ to **Studio**. Choose **Flat** for a neutral curve.
 4. Tap **Apply changes** and switch between **Original** and **Processed** to hear the result.
 
-[Recorder and EQ](images/0.40.3/en/recorder.png)
+[Recorder and EQ](images/0.40.4/en/recorder.png)
 
 ## Stems
 
@@ -206,7 +223,7 @@ Open **Split**. Tap the engine row to reveal the settings before importing a fil
 
 Import the song. Android reads the audio and writes the separated tracks progressively. Check [storage requirements](#library) before starting a long song. Wait for **Saved to library** before closing the session.
 
-[Engine and CPU settings](images/0.40.3/en/stems.png) · [Six-stem mixer](images/0.40.3/en/mixer.png)
+[Engine and CPU settings](images/0.40.4/en/stems.png) · [Six-stem mixer](images/0.40.4/en/mixer.png)
 
 Each track has a waveform and a matching level slider. Vocals are blue, drums violet, bass mint, guitar pink, piano cyan and other instruments orange. “Other” can include several instruments.
 
@@ -271,7 +288,9 @@ Editing or opening a review does not send audio. The Android chooser handles del
 
 ## Updates
 
-Kopetunes runs on ARM64 Android devices with Android 8 or later. Keep Android System WebView current. Open [Releases](https://github.com/pavillavic/Kopetunes/releases) and download the APK under **Assets**. To keep your library, install over the previous version and choose **Update**. Kopetunes checks GitHub for release information at startup.
+**Updating from an earlier version?** Download [Kopetunes-0.40.4.apk](https://github.com/pavillavic/Kopetunes/releases/download/v0.40.4/Kopetunes-0.40.4.apk) manually this time. Earlier versions look for the previous filename and may report that you are up to date. Open the file and choose **Update** to keep your library. After this update, Kopetunes recognizes the new filename format.
+
+Kopetunes runs on ARM64 Android devices with Android 8 or later. Keep Android System WebView current. Kopetunes checks GitHub for release information at startup.
 
 Choose **Open GitHub** to see the release or **Later** to receive the reminder again at the next launch. Tap **Settings → Check for updates** for a manual check. Only this check and opening external links require a connection. The info button in **Detect** opens **About Kopetunes**. Read **App license** and **Third-party notices** offline.
 

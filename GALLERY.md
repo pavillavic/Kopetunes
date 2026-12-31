@@ -1,46 +1,78 @@
 <p align="center"><strong>English</strong> · <a href="GALLERY.es.md">Español</a></p>
 
-[Kopetunes](README.md) · [Manual](MANUAL.md) · [Changelog](CHANGELOG.md) · [Release notes](https://github.com/pavillavic/Kopetunes/releases/tag/v0.40.3)
+[Kopetunes](README.md) · [Manual](MANUAL.md) · [Changelog](CHANGELOG.md) · [Release notes](https://github.com/pavillavic/Kopetunes/releases/tag/v0.40.4)
 
-# Kopetunes 0.40.3 gallery
+# Kopetunes 0.40.4 gallery
 
 Tap a screenshot to enlarge it. The interface is in English. Multitrack and mixer examples use simulated audio data.
 
-[Multitrack](#multitrack) · [Recording and inputs](#recording-and-inputs) · [Playback and analysis](#playback-and-analysis) · [Voice and stems](#voice-and-stems) · [Settings and help](#settings-and-help) · [Kopetunes 0.40.0](#kopetunes-0400) · [Earlier versions](#earlier-versions) · [Reference screenshots from 0.39.2](#reference-screenshots-from-0392)
+[Multitrack](#multitrack) · [Track effects](#track-effects) · [Recording and inputs](#recording-and-inputs) · [Playback and analysis](#playback-and-analysis) · [Voice and stems](#voice-and-stems) · [Settings and help](#settings-and-help) · [Kopetunes 0.40.3](#kopetunes-0403) · [Kopetunes 0.40.0](#kopetunes-0400) · [Earlier versions](#earlier-versions) · [Reference screenshots from 0.39.2](#reference-screenshots-from-0392)
 
 ## Multitrack
 
 | Tracks in horizontal rows | Tracks in vertical columns | Time signature and accents |
 | :---: | :---: | :---: |
-| <a href="images/0.40.3/en/rows.png"><img width="232" src="images/0.40.3/en/rows.png" alt="Tracks in horizontal rows"></a> | <a href="images/0.40.3/en/columns.png"><img width="232" src="images/0.40.3/en/columns.png" alt="Tracks in vertical columns"></a> | <a href="images/0.40.3/en/meter.png"><img width="232" src="images/0.40.3/en/meter.png" alt="Time signature and accents"></a> |
+| <a href="images/0.40.4/en/rows.png"><img width="232" src="images/0.40.4/en/rows.png" alt="Tracks in horizontal rows"></a> | <a href="images/0.40.4/en/columns.png"><img width="232" src="images/0.40.4/en/columns.png" alt="Tracks in vertical columns"></a> | <a href="images/0.40.4/en/meter.png"><img width="232" src="images/0.40.4/en/meter.png" alt="Time signature and accents"></a> |
+
+## Track effects
+
+| EQ on the vocal track | Compression and cleanup | Original and processed audio |
+| :---: | :---: | :---: |
+| <a href="images/0.40.4/en/eq.png"><img width="232" src="images/0.40.4/en/eq.png" alt="EQ on the vocal track"></a> | <a href="images/0.40.4/en/fx.png"><img width="232" src="images/0.40.4/en/fx.png" alt="Compression and cleanup"></a> | <a href="images/0.40.4/en/compare.png"><img width="232" src="images/0.40.4/en/compare.png" alt="Original and processed audio"></a> |
+
+| Timeline zoom | Remove a recording | Visual guide to track effects |
+| :---: | :---: | :---: |
+| <a href="images/0.40.4/en/zoom.png"><img width="232" src="images/0.40.4/en/zoom.png" alt="Timeline zoom"></a> | <a href="images/0.40.4/en/delete.png"><img width="232" src="images/0.40.4/en/delete.png" alt="Remove a recording"></a> | <a href="images/0.40.4/en/guide-fx.png"><img width="232" src="images/0.40.4/en/guide-fx.png" alt="Visual guide to track effects"></a> |
 
 ## Recording and inputs
 
 | Track settings | Input and monitoring | Recording a take |
 | :---: | :---: | :---: |
-| <a href="images/0.40.3/en/controls.png"><img width="232" src="images/0.40.3/en/controls.png" alt="Track settings"></a> | <a href="images/0.40.3/en/monitor.png"><img width="232" src="images/0.40.3/en/monitor.png" alt="Input and monitoring"></a> | <a href="images/0.40.3/en/record.png"><img width="232" src="images/0.40.3/en/record.png" alt="Recording a take"></a> |
+| <a href="images/0.40.4/en/controls.png"><img width="232" src="images/0.40.4/en/controls.png" alt="Track settings"></a> | <a href="images/0.40.4/en/monitor.png"><img width="232" src="images/0.40.4/en/monitor.png" alt="Input and monitoring"></a> | <a href="images/0.40.4/en/record.png"><img width="232" src="images/0.40.4/en/record.png" alt="Recording a take"></a> |
 
 ## Playback and analysis
 
 | Playback and editing | Chord detector | Chord chart and fingering |
 | :---: | :---: | :---: |
-| <a href="images/0.40.3/en/review.png"><img width="232" src="images/0.40.3/en/review.png" alt="Playback and editing"></a> | <a href="images/0.40.3/en/home.png"><img width="232" src="images/0.40.3/en/home.png" alt="Chord detector"></a> | <a href="images/0.40.3/en/analysis.png"><img width="232" src="images/0.40.3/en/analysis.png" alt="Chord chart and fingering"></a> |
+| <a href="images/0.40.4/en/review.png"><img width="232" src="images/0.40.4/en/review.png" alt="Playback and editing"></a> | <a href="images/0.40.4/en/home.png"><img width="232" src="images/0.40.4/en/home.png" alt="Chord detector"></a> | <a href="images/0.40.4/en/analysis.png"><img width="232" src="images/0.40.4/en/analysis.png" alt="Chord chart and fingering"></a> |
 
 ## Voice and stems
 
 | Voice and parametric EQ | Engine and CPU options | Stem mixer |
 | :---: | :---: | :---: |
-| <a href="images/0.40.3/en/recorder.png"><img width="232" src="images/0.40.3/en/recorder.png" alt="Voice and parametric EQ"></a> | <a href="images/0.40.3/en/stems.png"><img width="232" src="images/0.40.3/en/stems.png" alt="Engine and CPU options"></a> | <a href="images/0.40.3/en/mixer.png"><img width="232" src="images/0.40.3/en/mixer.png" alt="Stem mixer"></a> |
+| <a href="images/0.40.4/en/recorder.png"><img width="232" src="images/0.40.4/en/recorder.png" alt="Voice and parametric EQ"></a> | <a href="images/0.40.4/en/stems.png"><img width="232" src="images/0.40.4/en/stems.png" alt="Engine and CPU options"></a> | <a href="images/0.40.4/en/mixer.png"><img width="232" src="images/0.40.4/en/mixer.png" alt="Stem mixer"></a> |
 
 ## Settings and help
 
 | Appearance settings | Help and updates | Visual guide |
 | :---: | :---: | :---: |
-| <a href="images/0.40.3/en/settings.png"><img width="232" src="images/0.40.3/en/settings.png" alt="Appearance settings"></a> | <a href="images/0.40.3/en/help.png"><img width="232" src="images/0.40.3/en/help.png" alt="Help and updates"></a> | <a href="images/0.40.3/en/tour.png"><img width="232" src="images/0.40.3/en/tour.png" alt="Visual guide"></a> |
+| <a href="images/0.40.4/en/settings.png"><img width="232" src="images/0.40.4/en/settings.png" alt="Appearance settings"></a> | <a href="images/0.40.4/en/help.png"><img width="232" src="images/0.40.4/en/help.png" alt="Help and updates"></a> | <a href="images/0.40.4/en/tour.png"><img width="232" src="images/0.40.4/en/tour.png" alt="Visual guide"></a> |
 
 ---
 
 Historical screenshots show earlier interfaces.
+
+## Kopetunes 0.40.3
+
+| Tracks in horizontal rows | Tracks in vertical columns | Time signature and accents |
+| :---: | :---: | :---: |
+| <a href="images/0.40.3/en/rows.png"><img width="232" src="images/0.40.3/en/rows.png" alt="Tracks in horizontal rows"></a> | <a href="images/0.40.3/en/columns.png"><img width="232" src="images/0.40.3/en/columns.png" alt="Tracks in vertical columns"></a> | <a href="images/0.40.3/en/meter.png"><img width="232" src="images/0.40.3/en/meter.png" alt="Time signature and accents"></a> |
+
+| Track settings | Input and monitoring | Recording a take |
+| :---: | :---: | :---: |
+| <a href="images/0.40.3/en/controls.png"><img width="232" src="images/0.40.3/en/controls.png" alt="Track settings"></a> | <a href="images/0.40.3/en/monitor.png"><img width="232" src="images/0.40.3/en/monitor.png" alt="Input and monitoring"></a> | <a href="images/0.40.3/en/record.png"><img width="232" src="images/0.40.3/en/record.png" alt="Recording a take"></a> |
+
+| Playback and editing | Chord detector | Chord chart and fingering |
+| :---: | :---: | :---: |
+| <a href="images/0.40.3/en/review.png"><img width="232" src="images/0.40.3/en/review.png" alt="Playback and editing"></a> | <a href="images/0.40.3/en/home.png"><img width="232" src="images/0.40.3/en/home.png" alt="Chord detector"></a> | <a href="images/0.40.3/en/analysis.png"><img width="232" src="images/0.40.3/en/analysis.png" alt="Chord chart and fingering"></a> |
+
+| Voice and parametric EQ | Engine and CPU options | Stem mixer |
+| :---: | :---: | :---: |
+| <a href="images/0.40.3/en/recorder.png"><img width="232" src="images/0.40.3/en/recorder.png" alt="Voice and parametric EQ"></a> | <a href="images/0.40.3/en/stems.png"><img width="232" src="images/0.40.3/en/stems.png" alt="Engine and CPU options"></a> | <a href="images/0.40.3/en/mixer.png"><img width="232" src="images/0.40.3/en/mixer.png" alt="Stem mixer"></a> |
+
+| Appearance settings | Help and updates | Visual guide |
+| :---: | :---: | :---: |
+| <a href="images/0.40.3/en/settings.png"><img width="232" src="images/0.40.3/en/settings.png" alt="Appearance settings"></a> | <a href="images/0.40.3/en/help.png"><img width="232" src="images/0.40.3/en/help.png" alt="Help and updates"></a> | <a href="images/0.40.3/en/tour.png"><img width="232" src="images/0.40.3/en/tour.png" alt="Visual guide"></a> |
 
 ## Kopetunes 0.40.0
 

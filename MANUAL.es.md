@@ -1,10 +1,10 @@
 <p align="center"><a href="MANUAL.md">English</a> · <strong>Español</strong></p>
 
-[Kopetunes](README.es.md) · [Capturas](GALLERY.es.md) · [Historial](CHANGELOG.es.md) · [Notas de la versión](https://github.com/pavillavic/Kopetunes/releases/tag/v0.40.3)
+[Kopetunes](README.es.md) · [Capturas](GALLERY.es.md) · [Historial](CHANGELOG.es.md) · [Notas de la versión](https://github.com/pavillavic/Kopetunes/releases/tag/v0.40.4)
 
-# Manual de Kopetunes 0.40.3
+# Manual de Kopetunes 0.40.4
 
-[Configuración y arranque](#configuración-y-arranque) · [Inicio y captura](#inicio-y-captura) · [Multipista](#multipista) · [Compases personalizados](#compases-personalizados) · [Acordes y reproducción](#acordes-y-reproducción) · [Digitaciones](#digitaciones) · [Escucha en vivo](#escucha-en-vivo) · [Letra y ritmo](#letra-y-ritmo) · [Metrónomo y afinador](#metrónomo-y-afinador) · [Grabadora de voz](#grabadora-de-voz) · [Separación y mezcla](#separación-y-mezcla) · [Biblioteca](#biblioteca) · [Exportación](#exportación) · [Aportaciones voluntarias](#aportaciones-voluntarias) · [Instalación y actualizaciones](#instalación-y-actualizaciones) · [Solución de problemas](#solución-de-problemas)
+[Configuración y arranque](#configuración-y-arranque) · [Inicio y captura](#inicio-y-captura) · [Multipista](#multipista) · [Efectos por pista](#efectos-por-pista) · [Compases personalizados](#compases-personalizados) · [Acordes y reproducción](#acordes-y-reproducción) · [Digitaciones](#digitaciones) · [Escucha en vivo](#escucha-en-vivo) · [Letra y ritmo](#letra-y-ritmo) · [Metrónomo y afinador](#metrónomo-y-afinador) · [Grabadora de voz](#grabadora-de-voz) · [Separación y mezcla](#separación-y-mezcla) · [Biblioteca](#biblioteca) · [Exportación](#exportación) · [Aportaciones voluntarias](#aportaciones-voluntarias) · [Instalación y actualizaciones](#instalación-y-actualizaciones) · [Solución de problemas](#solución-de-problemas)
 
 ## Configuración y arranque
 
@@ -16,7 +16,7 @@ Al abrir por primera vez, sigue el **Recorrido visual**. Usa **Siguiente**, **An
 - **Ícono de la aplicación.** En **Apariencia → Ícono de la aplicación**, toca una opción para aplicarla. **Automático** sigue el modo claro u oscuro del teléfono aunque el tema de Kopetunes sea distinto. **Claro** mantiene Ópalo y **Oscuro** mantiene Ónix. Cierra el selector sin elegir para conservar el ícono actual. La pantalla de inicio puede tardar unos momentos en actualizarse.
 - **Audio.** Detectar y Voz usan de forma predeterminada el micrófono del teléfono, incluso con audífonos conectados. Puedes seleccionar otra entrada para la siguiente toma o dejar que Android la elija. Si desconectas la entrada externa seleccionada, la app recurre al micrófono del teléfono. Un aviso breve indica cuándo conectas o desconectas un dispositivo. Toca **Detectar entradas y salidas** para actualizar la lista de dispositivos disponibles en el teléfono.
 
-[Detectar](images/0.40.3/en/home.png) · [Configuración](images/0.40.3/en/settings.png)
+[Detectar](images/0.40.4/en/home.png) · [Configuración](images/0.40.4/en/settings.png)
 
 ## Inicio y captura
 
@@ -34,7 +34,7 @@ El selector acepta WAV, MP3, M4A, FLAC y OGG. La grabadora también ofrece AAC. 
 ### Graba la guitarra y después la voz
 
 1. Conecta audífonos con cable. Entra a **Grabar → Multipista**. Toca el control de entrada y revisa **Entrada de audio**. Deja seleccionado el micrófono del teléfono si vas a cantar frente al celular.
-2. Elige una pista vacía. La **R** indica qué pista va a grabar. Actívala solo en esa pista. Toca el botón rojo, permite el acceso al micrófono y toca la guitarra. Vuelve a presionar el botón para detener la grabación. Espera a que se guarde en la biblioteca.
+2. Elige una pista vacía. La **R** indica qué pista va a grabar. Actívala solo en esa pista. Toca el botón rojo, permite el acceso al micrófono y toca la guitarra. Vuelve a presionar el botón para detener la grabación. La sesión se guarda automáticamente.
 3. Toca **+** para agregar otra pista. Deja la **R** activa solo en la nueva. Desactiva la **M** de la guitarra y cualquier **S** para que se escuche la primera toma.
 4. Toca **Volver al inicio** y graba la voz. La guitarra suena mientras cantas. Deja **Monitor** en **Apagado** para escuchar la guitarra sin oír tu propia voz a través del micrófono.
 5. Detén la grabación, regresa al inicio y reproduce las dos pistas. Ajusta **Volumen** y **Paneo** en cada una. Toca **Exportar mezcla** para guardar el resultado.
@@ -48,13 +48,30 @@ Para grabar varias fuentes al mismo tiempo, selecciona una entrada multicanal y 
 ### Edita un proyecto
 
 - **Horizontal · Filas** muestra el avance de izquierda a derecha. **Vertical · Columnas** lo muestra de arriba abajo. Puedes cambiar de vista sin perder la posición durante la reproducción. Toca la línea de tiempo para saltar a otro punto.
-- Abre los ajustes de una pista para cambiar el nombre, el **Volumen** (0–125 %) y el **Paneo**, o activar **Filtro y compresión**. **M** silencia la pista. **S** deja sonar solo las pistas que elegiste.
+- Abre los ajustes de una pista para cambiar el nombre, el **Volumen** (0–125 %) y el **Paneo**, o activar **Filtro y compresión** antes de aplicar efectos a la pista. **M** silencia la pista. **S** deja sonar solo las pistas que elegiste.
 - Usa **Posición (s)** para mover la toma. Ajusta **Recortar inicio** y **Recortar final** para acortarla. **Duplicar** crea una copia. Coloca el cursor dentro de la toma y toca **Dividir aquí** para pasar la segunda parte a otra pista. **Eliminar pista** la quita del proyecto.
 - **Deshacer** y **Rehacer** permiten recuperar hasta 20 cambios del proyecto abierto. El historial se borra al volver a abrirlo. Mantén Kopetunes en primer plano mientras grabas. Si sales de la app, se detiene la captura.
 - En **Proyecto** (⋯) puedes cambiar el nombre, elegir **Nuevo proyecto** o **Importar audio**. Abre la carpeta para retomar un proyecto guardado. Espera a que termine de guardarse antes de salir.
 - **Exportar mezcla** incluye las pistas que se escuchan. **Exportar pista** guarda la seleccionada con su posición y ajustes, aunque esté silenciada o haya otra en solo. Ambas opciones generan WAV estéreo a 48 kHz y 16 bits. La app reduce los picos excesivos para evitar saturación.
 
-**Límites del proyecto.** Cada archivo mono o estéreo que importes puede pesar hasta 160 MB. Las pistas y el historial de cambios comparten un máximo de 33 554 432 muestras de canal. Equivale a unos 11 minutos y 39 segundos de audio mono a 48 kHz. Las tomas en estéreo o superpuestas consumen ese espacio más rápido. La mezcla puede durar hasta 700 segundos.
+**Límites del proyecto.** Cada archivo mono o estéreo que importes puede pesar hasta 160 MB. Las pistas y el historial de cambios comparten un máximo de 33 554 432 muestras de canal. Equivale a unos 11 minutos y 39 segundos de audio mono a 48 kHz. Los originales, las copias procesadas, las tomas en estéreo y el historial de cambios consumen ese espacio. La mezcla puede durar hasta 700 segundos.
+
+### Zoom y controles de pista
+
+- Separa dos dedos sobre la onda para acercarte y júntalos para alejarte. Muévelos juntos para recorrer la toma. Toca el indicador de aumento junto al reloj para ver toda la sesión. Si usas teclado, enfoca la línea de tiempo y pulsa **+**, **−** o **0**.
+- Selecciona la pista por su nombre. Toca **−** junto a **+** para quitarla. Una pista vacía se elimina de inmediato. Si contiene audio, revisa el nombre y elige **Eliminar pista** o **Cancelar**. Si quitas la última, queda una pista vacía. **Deshacer** recupera el estado anterior mientras tengas abierta la sesión.
+- Si la grabación no inicia, toca **+** o elige una pista vacía, activa la **R** y vuelve a tocar el botón rojo. Las pistas que ya tienen audio quedan protegidas contra grabaciones encima.
+
+## Efectos por pista
+
+1. **Empieza en Voz o en Multipista.** Después de grabar con el micrófono en **Voz**, cambia a **Multipista**. La última toma nueva aparece una sola vez al inicio de la sesión actual, en la primera pista vacía sin modificar o en una nueva. Si elegiste **Procesada** y ya está lista, también se conserva la original. Los archivos abiertos en Voz y las tomas que recuperas de la biblioteca quedan fuera de este traspaso automático. Para agregar un archivo, usa **Proyecto → Importar audio**.
+2. Detén la reproducción y elige **Monitor → Apagado**. Selecciona una pista con audio y toca **EQ y efectos**. Confirma el nombre y el color en el encabezado. Estos ajustes se aplican a lo que ya grabaste. El monitoreo en vivo tiene sus propios controles.
+3. Elige el **Perfil** y la **Duración**. **Sincronía** mantiene el tiempo de las demás pistas. **Reel** acorta las pausas solo en esta pista y puede adelantar las frases siguientes. En **Ecualizador paramétrico**, toca **Desbloquear** para cambiar el [ajuste predefinido o las bandas](#elige-y-bloquea-la-curva-de-ecualización). El EQ y el **Procesamiento de voz** se encienden por separado.
+4. Ajusta **Ruido**, **Respiración**, **De-esser**, **Compresión** y **Zumbido**. Activa **Suavizar chasquidos** y **Reducir roces y golpes de aire graves** si hacen falta. Para tomar una muestra de ruido, coloca el cursor en medio segundo de ambiente sin voz antes de abrir el panel. Después toca **Usar esta pausa**. **Restablecer perfil** recupera los valores del perfil.
+5. Toca **Aplicar cambios** y espera a que se cierre el panel o elige **Cancelar** para conservar los ajustes anteriores. Cada edición parte de la grabación original. Al aplicar los efectos se sustituye el ajuste rápido **Filtro y compresión**.
+6. Toca el nombre de la pista junto al deslizador de volumen. Alterna entre **Original** y **Procesada** y reproduce la mezcla. Las dos opciones de exportación WAV usan la versión seleccionada. Si falta memoria, exporta la mezcla y abre otro proyecto. En **Configuración → Ayuda → Recorrido visual → Índice** encontrarás **Ajusta cada pista**.
+
+[Ecualizador de pista](images/0.40.4/en/eq.png) · [Procesamiento](images/0.40.4/en/fx.png) · [Comparación](images/0.40.4/en/compare.png) · [Zoom](images/0.40.4/en/zoom.png)
 
 ## Compases personalizados
 
@@ -127,14 +144,14 @@ Graba, importa un archivo o usa la toma que ya tienes en el detector. La grabado
 
 ### Elige y bloquea la curva de ecualización
 
-El ecualizador viene bloqueado. Las perillas atenuadas indican que puedes desplazarte sin mover las bandas. Toca **Desbloquear** antes de editar.
+El ecualizador viene bloqueado. Una burbuja señala **Desbloquear** si intentas mover un control bloqueado. Cuando apagas el EQ, los puntos de color se atenúan. Las perillas atenuadas indican que puedes desplazarte sin mover las bandas. Toca **Desbloquear** antes de editar.
 
 1. Empieza con **Estudio** o **Plano**. Para voz hablada elige **Podcast**, **Locución** o **Entrevista**. Para modificar el timbre tienes **Voz cálida**, **Voz clara**, **Menos sibilancia** y **Menos graves**. Según el entorno puedes usar **Micrófono móvil** o **Exterior**. Para música elige **Canto**, **Guitarra acústica** o **Piano**.
 2. Arrastra un punto de color o ajusta los valores con las perillas y los campos numéricos. La frecuencia va de 20 Hz a 20 kHz. En las bandas con ganancia puedes ajustar de −12 a +12 dB. El factor Q va de 0,2 a 10. Al subirlo, se estrecha el intervalo de frecuencias afectado.
 3. Toca **Bloquear** para desplazarte sobre la gráfica sin mover las bandas. Kopetunes recuerda el bloqueo. Toca **Desbloquear** para volver a editar, cambiar de ajuste o restablecer la curva. **Reset** recupera el ajuste **Estudio**. Si quieres una curva neutra, elige **Plano**.
 4. Toca **Aplicar cambios** y alterna entre **Original** y **Procesada** para comparar.
 
-[Grabadora y ecualizador](images/0.40.3/en/recorder.png)
+[Grabadora y ecualizador](images/0.40.4/en/recorder.png)
 
 ## Separación y mezcla
 
@@ -154,7 +171,7 @@ Entra en **Separar** y toca la fila del motor para ver la configuración antes d
 
 Toca **Elegir archivo**. Android lee el audio y guarda progresivamente las pistas en disco. Antes de separar una canción larga, revisa [cuánto espacio necesitas](#biblioteca). Espera a ver **Guardado en la biblioteca** antes de cerrar la sesión.
 
-[Motor y CPU](images/0.40.3/en/stems.png) · [Mezclador de seis pistas](images/0.40.3/en/mixer.png)
+[Motor y CPU](images/0.40.4/en/stems.png) · [Mezclador de seis pistas](images/0.40.4/en/mixer.png)
 
 Cada pista tiene su forma de onda y un control de volumen del mismo color. La voz usa azul, la batería violeta, el bajo verde menta, la guitarra rosa, el piano cian y los demás instrumentos naranja. La pista **Otros** puede reunir varios instrumentos.
 
@@ -203,7 +220,9 @@ Tras revisar y consentir, **Compartir WAV** prepara un archivo mono a 11 025 Hz 
 
 ## Instalación y actualizaciones
 
-Kopetunes funciona en dispositivos ARM64 con Android 8 o posterior. Mantén Android System WebView al día. Abre [Releases](https://github.com/pavillavic/Kopetunes/releases) y descarga la APK en **Assets**. Para conservar la biblioteca, instala sobre la versión anterior y elige **Actualizar**. Al abrirse, Kopetunes consulta en GitHub la información de versiones.
+**¿Vienes de una versión anterior?** Esta vez descarga [Kopetunes-0.40.4.apk](https://github.com/pavillavic/Kopetunes/releases/download/v0.40.4/Kopetunes-0.40.4.apk) manualmente. El actualizador instalado busca el nombre anterior y puede indicar que ya tienes la última versión. Abre el archivo y elige **Actualizar** para conservar tu biblioteca. A partir de esta versión, Kopetunes reconoce el nuevo formato del nombre.
+
+Kopetunes funciona en dispositivos ARM64 con Android 8 o posterior. Mantén Android System WebView al día. Al abrirse, Kopetunes consulta en GitHub la información de versiones.
 
 Elige **Abrir GitHub** para ver la versión o **Más tarde** para que el aviso vuelva la próxima vez que abras la app. Toca **Configuración → Buscar actualizaciones** para hacer la consulta manual. Necesitas conexión para consultar GitHub y abrir enlaces externos. El botón de información de **Detectar** abre **Acerca de Kopetunes**. Ahí puedes consultar **Licencia de uso** y **Avisos de terceros** sin conexión.
 

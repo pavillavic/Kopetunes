@@ -1,8 +1,28 @@
 <p align="center"><a href="CHANGELOG.md">English</a> · <strong>Español</strong></p>
 
-[Kopetunes](README.es.md) · [Capturas](GALLERY.es.md) · [Manual](MANUAL.es.md) · [Notas de la versión](https://github.com/pavillavic/Kopetunes/releases/tag/v0.40.3)
+[Kopetunes](README.es.md) · [Capturas](GALLERY.es.md) · [Manual](MANUAL.es.md) · [Notas de la versión](https://github.com/pavillavic/Kopetunes/releases/tag/v0.40.4)
 
 # Historial de Kopetunes
+
+## [0.40.4](https://github.com/pavillavic/Kopetunes/releases/tag/v0.40.4) · Estable
+
+### Novedades
+
+- **Efectos por pista.** Dale un sonido distinto a la voz y a la guitarra. Selecciona una pista grabada y abre EQ y efectos para ajustar sus ocho bandas, compresión y limpieza.
+- **Audio original y procesado.** Compara ambas versiones en los ajustes de la pista. La reproducción y el WAV usan la que elijas. Puedes volver a la original.
+- **De Voz a Multipista.** Graba en Voz y cambia a Multipista. Tu última toma de micrófono ocupa una pista propia. Se conservan las grabaciones anteriores y la toma aparece una sola vez.
+- **Zoom en la línea de tiempo.** Separa dos dedos para acercarte, desplázalos juntos para recorrer la onda y toca el indicador de aumento para ver toda la sesión.
+
+### Mejoras
+
+- **Manejo de pistas.** Usa − junto a + para quitar una pista. Kopetunes pide confirmación si hay audio y te avisa si falta activar la R de una pista vacía para grabar.
+- **Espacio de grabación.** El selector más compacto deja más espacio para las ondas. El paneo muestra el color de la pista y el recorrido visual explica los controles nuevos.
+- **Aviso del ecualizador.** Si intentas mover una banda bloqueada, una burbuja señala Desbloquear. Al apagar el EQ se atenúan los puntos de color.
+
+### Correcciones
+
+- **Pistas verticales.** Los botones R, M y S quedan separados en columnas angostas. Al cambiar de vista, las pistas se desvanecen antes de aparecer en la nueva posición.
+- **Detección de actualizaciones.** Instala la 0.40.4 manualmente una vez. Esta versión reconocerá los próximos instaladores que lleven el número de versión.
 
 ## [0.40.3](https://github.com/pavillavic/Kopetunes/releases/tag/v0.40.3) · Estable
 

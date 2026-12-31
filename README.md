@@ -7,24 +7,24 @@
 </picture>
 </p>
 
-<p align="center"><a href="https://github.com/pavillavic/Kopetunes/releases/download/v0.40.3/Kopetunes-pruebas.apk"><img width="214" src="images/brand/download-en.svg" alt="Download APK"></a></p>
+<p align="center"><a href="https://github.com/pavillavic/Kopetunes/releases/download/v0.40.4/Kopetunes-0.40.4.apk"><img width="214" src="images/brand/download-en.svg" alt="Download APK"></a></p>
 
-<p align="center"><img height="23" src="images/brand/badges/version-en.svg" alt="Version 0.40.3"> <img height="23" src="images/brand/badges/platform-en.svg" alt="Platform Android 8+ · ARM64"> <img height="23" src="images/brand/badges/apk-en.svg" alt="APK 369.5 MB"> <img height="23" src="images/brand/badges/license-en.svg" alt="License Freeware"> <img height="23" src="images/brand/badges/phase-en.svg" alt="Status Stable"> <img height="23" src="images/brand/badges/languages-en.svg" alt="2 languages"></p>
+<p align="center"><img height="23" src="images/brand/badges/version-en.svg" alt="Version 0.40.4"> <img height="23" src="images/brand/badges/platform-en.svg" alt="Platform Android 8+ · ARM64"> <img height="23" src="images/brand/badges/apk-en.svg" alt="APK 369.5 MB"> <img height="23" src="images/brand/badges/license-en.svg" alt="License Freeware"> <img height="23" src="images/brand/badges/phase-en.svg" alt="Status Stable"> <img height="23" src="images/brand/badges/languages-en.svg" alt="2 languages"></p>
 
-[Screenshots](GALLERY.md) · [Manual](MANUAL.md) · [Changelog](CHANGELOG.md) · [Release notes](https://github.com/pavillavic/Kopetunes/releases/tag/v0.40.3)
+[Screenshots](GALLERY.md) · [Manual](MANUAL.md) · [Changelog](CHANGELOG.md) · [Release notes](https://github.com/pavillavic/Kopetunes/releases/tag/v0.40.4)
 
-Record a guitar part, put on headphones and sing along on a second track. Kopetunes brings multitrack recording, chord charts and stem mixing together on an Android phone. The audio models run on your device.
+Record a voice idea and switch to Multitrack to add guitar. Set the EQ and compression for each track, listen to the mix and save a WAV. Kopetunes also detects chords and separates instruments on your Android phone.
 
 ## Install or update
 
-[Download the APK](https://github.com/pavillavic/Kopetunes/releases/download/v0.40.3/Kopetunes-pruebas.apk) from the [official release](https://github.com/pavillavic/Kopetunes/releases/tag/v0.40.3). On first install, allow Android to open the APK from the app you used to download it. For an update, open the file and choose **Update**. Keep your existing installation to preserve your library.
+**Updating from an earlier version?** Download [Kopetunes-0.40.4.apk](https://github.com/pavillavic/Kopetunes/releases/download/v0.40.4/Kopetunes-0.40.4.apk) manually this time. Earlier versions look for the previous filename and may report that you are up to date. Open the file and choose **Update** to keep your library. After this update, Kopetunes recognizes the new filename format.
 
-The file is named **Kopetunes-pruebas.apk** for compatibility with the updater. Version 0.40.3 is stable. In **Settings**, tap **Check for updates**. **Later** brings the reminder back at the next launch. [Verify the SHA-256](https://github.com/pavillavic/Kopetunes/releases/download/v0.40.3/SHA256SUMS.txt).
+For a first install, allow Android to open the APK from the app you used to download it. For future updates, tap **Settings → Check for updates**. Choose **Later** to see the reminder at the next launch. [Verify SHA-256](https://github.com/pavillavic/Kopetunes/releases/download/v0.40.4/SHA256SUMS.txt).
 
 ## First session
 
-1. In **Record → Multitrack**, arm an empty track with **R**, tap the red button and play. Stop and wait for the project to save.
-2. Connect headphones, add a track with **+**, return to the start and record your next part. Open **Export mix** to save a WAV.
+1. In **Record → Voice**, record a take and stop. Switch to **Multitrack** and tap **EQ & effects** to edit that track.
+2. Connect headphones, add a track with **+**, check that **R** is on, return to the start and record your next part. Open **Export mix** to save a WAV.
 3. To explore without recording, open **Detect → Analyze demo**. Tap a chord to hear the passage. Find the **Visual guide** under **Settings → Help**.
 
 ## Inside Kopetunes
@@ -37,17 +37,17 @@ The file is named **Kopetunes-pruebas.apk** for compatibility with the updater. 
 
 Tap a screenshot to enlarge it. The interface is in English. Multitrack and mixer examples use simulated audio data.
 
-| Tracks in horizontal rows | Tracks in vertical columns | Time signature and accents |
+| Vertical tracks | EQ on the vocal track | Compression and cleanup |
 | :---: | :---: | :---: |
-| <a href="images/0.40.3/en/rows.png"><img width="232" src="images/0.40.3/en/rows.png" alt="Tracks in horizontal rows"></a> | <a href="images/0.40.3/en/columns.png"><img width="232" src="images/0.40.3/en/columns.png" alt="Tracks in vertical columns"></a> | <a href="images/0.40.3/en/meter.png"><img width="232" src="images/0.40.3/en/meter.png" alt="Time signature and accents"></a> |
+| <a href="images/0.40.4/en/columns.png"><img width="232" src="images/0.40.4/en/columns.png" alt="Vertical tracks"></a> | <a href="images/0.40.4/en/eq.png"><img width="232" src="images/0.40.4/en/eq.png" alt="EQ on the vocal track"></a> | <a href="images/0.40.4/en/fx.png"><img width="232" src="images/0.40.4/en/fx.png" alt="Compression and cleanup"></a> |
 
 | Voice and parametric EQ | Chord chart and fingering | Stem mixer |
 | :---: | :---: | :---: |
-| <a href="images/0.40.3/en/recorder.png"><img width="232" src="images/0.40.3/en/recorder.png" alt="Voice and parametric EQ"></a> | <a href="images/0.40.3/en/analysis.png"><img width="232" src="images/0.40.3/en/analysis.png" alt="Chord chart and fingering"></a> | <a href="images/0.40.3/en/mixer.png"><img width="232" src="images/0.40.3/en/mixer.png" alt="Stem mixer"></a> |
+| <a href="images/0.40.4/en/recorder.png"><img width="232" src="images/0.40.4/en/recorder.png" alt="Voice and parametric EQ"></a> | <a href="images/0.40.4/en/analysis.png"><img width="232" src="images/0.40.4/en/analysis.png" alt="Chord chart and fingering"></a> | <a href="images/0.40.4/en/mixer.png"><img width="232" src="images/0.40.4/en/mixer.png" alt="Stem mixer"></a> |
 
 ## Tool directory
 
-[Settings and startup](MANUAL.md#settings-and-startup) · [Start](MANUAL.md#start) · [Multitrack](MANUAL.md#multitrack) · [Custom time signatures](MANUAL.md#custom-time-signatures) · [Chords](MANUAL.md#chords) · [Fingering](MANUAL.md#fingering) · [Live chords](MANUAL.md#live-chords) · [Lyrics](MANUAL.md#lyrics) · [Rhythm](MANUAL.md#rhythm) · [Practice](MANUAL.md#practice) · [Voice](MANUAL.md#voice) · [Stems](MANUAL.md#stems) · [Library](MANUAL.md#library) · [Export](MANUAL.md#export) · [Contributions](MANUAL.md#contributions) · [Updates](MANUAL.md#updates) · [Troubleshooting](MANUAL.md#troubleshooting)
+[Settings and startup](MANUAL.md#settings-and-startup) · [Start](MANUAL.md#start) · [Multitrack](MANUAL.md#multitrack) · [Track effects](MANUAL.md#track-effects) · [Custom time signatures](MANUAL.md#custom-time-signatures) · [Chords](MANUAL.md#chords) · [Fingering](MANUAL.md#fingering) · [Live chords](MANUAL.md#live-chords) · [Lyrics](MANUAL.md#lyrics) · [Rhythm](MANUAL.md#rhythm) · [Practice](MANUAL.md#practice) · [Voice](MANUAL.md#voice) · [Stems](MANUAL.md#stems) · [Library](MANUAL.md#library) · [Export](MANUAL.md#export) · [Contributions](MANUAL.md#contributions) · [Updates](MANUAL.md#updates) · [Troubleshooting](MANUAL.md#troubleshooting)
 
 ## Compatibility and formats
 
