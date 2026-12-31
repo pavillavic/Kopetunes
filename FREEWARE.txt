@@ -1,0 +1,16 @@
+Kopetunes
+D. R. © 2026 Pablo Villavicencio
+
+English
+
+Kopetunes is proprietary freeware. You can use the compiled Android app
+free of charge. Its source code is private. Third-party components retain
+their respective licenses. See THIRD-PARTY-NOTICES.txt for the notices
+and license texts.
+
+Español
+
+Kopetunes es freeware propietario. Puedes usar la aplicación compilada
+para Android sin costo. El código fuente es privado. Los componentes de
+terceros conservan sus respectivas licencias. Los avisos y los textos
+de las licencias se encuentran en THIRD-PARTY-NOTICES.txt.
